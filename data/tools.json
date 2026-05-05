@@ -75,6 +75,50 @@
       "logo": "📝"
     },
     {
+      "id": "copilot",
+      "isim": "Microsoft Copilot",
+      "aciklama": "Microsoft'un Bing ve Windows'a entegre ettiği AI asistanı. GPT-4 tabanlı olup web araması, görsel üretimi ve belge analizi yapabilir. Türkçe tam destekler.",
+      "kategori": "yazi",
+      "url": "https://copilot.microsoft.com",
+      "ucret": "freemium",
+      "turkceArayuz": true,
+      "etiket": "popüler",
+      "logo": "🪟"
+    },
+    {
+      "id": "deepseek",
+      "isim": "DeepSeek",
+      "aciklama": "Çin'in öne çıkan açık kaynaklı dil modeli. Güçlü matematik ve kodlama yetenekleriyle dikkat çeken, ücretsiz kullanılabilen rekabetçi bir AI asistanı.",
+      "kategori": "yazi",
+      "url": "https://chat.deepseek.com",
+      "ucret": "ucretsiz",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🐋"
+    },
+    {
+      "id": "meta-ai",
+      "isim": "Meta AI",
+      "aciklama": "Meta'nın Llama modeline dayanan ücretsiz AI asistanı. WhatsApp, Instagram ve Facebook ile entegre çalışır; görsel üretimi ve sohbet desteği sunar.",
+      "kategori": "yazi",
+      "url": "https://ai.meta.com",
+      "ucret": "ucretsiz",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🌀"
+    },
+    {
+      "id": "copyai",
+      "isim": "Copy.ai",
+      "aciklama": "Pazarlama metinleri, sosyal medya paylaşımları, e-posta şablonları ve blog içerikleri oluşturmak için özelleştirilmiş AI yazı asistanı.",
+      "kategori": "yazi",
+      "url": "https://www.copy.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "📋"
+    },
+    {
       "id": "midjourney",
       "isim": "Midjourney",
       "aciklama": "Metin açıklamalarından yüksek kaliteli sanatsal görseller üreten AI aracı. Web arayüzü ve Discord üzerinden kullanılabilir.",
@@ -130,6 +174,39 @@
       "logo": "🦁"
     },
     {
+      "id": "ideogram",
+      "isim": "Ideogram",
+      "aciklama": "Görsel içine metin yerleştirme konusunda özelleşmiş AI görsel üretici. Afiş, logo, kapak tasarımı gibi yazı içeren görseller için idealdir.",
+      "kategori": "gorsel",
+      "url": "https://ideogram.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🔤"
+    },
+    {
+      "id": "bing-image",
+      "isim": "Bing Image Creator",
+      "aciklama": "Microsoft ve OpenAI iş birliğiyle geliştirilen, DALL·E tabanlı ücretsiz görsel oluşturma aracı. Microsoft hesabıyla anında kullanılabilir.",
+      "kategori": "gorsel",
+      "url": "https://www.bing.com/images/create",
+      "ucret": "ucretsiz",
+      "turkceArayuz": true,
+      "etiket": "önerilen",
+      "logo": "🖌️"
+    },
+    {
+      "id": "stability-ai",
+      "isim": "Stable Diffusion",
+      "aciklama": "Stability AI'nın açık kaynaklı görsel üretim modeli. DreamStudio üzerinden online kullanılabilir; özelleştirilebilir yapısıyla geliştiriciler için idealdir.",
+      "kategori": "gorsel",
+      "url": "https://dreamstudio.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🌊"
+    },
+    {
       "id": "github-copilot",
       "isim": "GitHub Copilot",
       "aciklama": "GitHub ve OpenAI iş birliğiyle geliştirilen gerçek zamanlı kod öneri sistemi. VS Code ve JetBrains gibi popüler editörlerle entegre çalışır.",
@@ -161,6 +238,39 @@
       "turkceArayuz": false,
       "etiket": "yeni",
       "logo": "▲"
+    },
+    {
+      "id": "bolt",
+      "isim": "Bolt.new",
+      "aciklama": "Tarayıcıda tam yığın web uygulamaları oluşturan AI geliştirici aracı. Doğal dil komutlarıyla kod yazar, çalıştırır ve dağıtır.",
+      "kategori": "kod",
+      "url": "https://bolt.new",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "⚙️"
+    },
+    {
+      "id": "windsurf",
+      "isim": "Windsurf",
+      "aciklama": "Codeium'un geliştirdiği AI kod editörü. Akış odaklı deneyimiyle bağlam farkındalıklı kod önerileri, hata tespiti ve refaktoring sunar.",
+      "kategori": "kod",
+      "url": "https://codeium.com/windsurf",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🏄"
+    },
+    {
+      "id": "replit-ai",
+      "isim": "Replit AI",
+      "aciklama": "Bulut tabanlı geliştirme ortamı Replit'e entegre AI asistanı. Kod tamamlama, açıklama ve hata düzeltme özelliklerini doğrudan tarayıcıda sunar.",
+      "kategori": "kod",
+      "url": "https://replit.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "♻️"
     },
     {
       "id": "perplexity",
@@ -196,6 +306,39 @@
       "logo": "🎓"
     },
     {
+      "id": "consensus",
+      "isim": "Consensus",
+      "aciklama": "Akademik makaleler üzerinden AI destekli arama yapan platform. Bilimsel soruları araştırırken kaynaklı, özetlenmiş bulgular sunar.",
+      "kategori": "egitim",
+      "url": "https://consensus.app",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "önerilen",
+      "logo": "🔬"
+    },
+    {
+      "id": "duolingo-max",
+      "isim": "Duolingo Max",
+      "aciklama": "Duolingo'nun GPT-4 destekli premium aboneliği. Roleplay ve hataların açıklanması gibi özelliklerle dil öğrenimini kişiselleştirir. Türkçe dil paketi mevcuttur.",
+      "kategori": "egitim",
+      "url": "https://www.duolingo.com",
+      "ucret": "ucretli",
+      "turkceArayuz": true,
+      "etiket": null,
+      "logo": "🦜"
+    },
+    {
+      "id": "wolfram",
+      "isim": "Wolfram Alpha",
+      "aciklama": "Matematik, fizik, kimya ve istatistik gibi alanlarda hesaplama yapan AI destekli bilgi motoru. Adım adım çözümler ve grafikler sunar.",
+      "kategori": "egitim",
+      "url": "https://www.wolframalpha.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🧮"
+    },
+    {
       "id": "elevenlabs",
       "isim": "ElevenLabs",
       "aciklama": "Gerçekçi ses sentezi ve klonlama platformu. Yazıdan sese dönüştürme, kendi sesinizi klonlama ve çok dilli seslendirme imkânı sunar.",
@@ -229,6 +372,28 @@
       "logo": "🎸"
     },
     {
+      "id": "murf",
+      "isim": "Murf AI",
+      "aciklama": "120'den fazla dil ve aksan desteğiyle profesyonel kalitede seslendirme üreten AI platformu. Sunum, reklam ve e-öğrenme içerikleri için idealdir.",
+      "kategori": "ses",
+      "url": "https://murf.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🔊"
+    },
+    {
+      "id": "adobe-podcast",
+      "isim": "Adobe Podcast",
+      "aciklama": "Adobe'nin ücretsiz ses iyileştirme aracı. Tek tıkla arka plan gürültüsünü temizler, ses kalitesini stüdyo düzeyine çıkarır.",
+      "kategori": "ses",
+      "url": "https://podcast.adobe.com",
+      "ucret": "ucretsiz",
+      "turkceArayuz": false,
+      "etiket": "önerilen",
+      "logo": "🎧"
+    },
+    {
       "id": "runway",
       "isim": "Runway",
       "aciklama": "Metin veya görsellerden video oluşturabilen, video düzenleme ve efekt ekleme imkânı sunan AI video platformu. Film yapımcıları için güçlü araçlar barındırır.",
@@ -260,6 +425,39 @@
       "turkceArayuz": false,
       "etiket": "yeni",
       "logo": "⚡"
+    },
+    {
+      "id": "sora",
+      "isim": "Sora",
+      "aciklama": "OpenAI'nin metin açıklamasından gerçekçi ve yaratıcı sahneler oluşturan video üretim modeli. Sinematik kalitede kısa videolar üretebilir.",
+      "kategori": "video",
+      "url": "https://sora.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🌅"
+    },
+    {
+      "id": "heygen",
+      "isim": "HeyGen",
+      "aciklama": "Kendi avatarınızla veya hazır karakterlerle AI destekli tanıtım videoları oluşturan platform. Çok dilli dubbing ve lip-sync teknolojisi sunar.",
+      "kategori": "video",
+      "url": "https://www.heygen.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "önerilen",
+      "logo": "🎭"
+    },
+    {
+      "id": "kling",
+      "isim": "Kling AI",
+      "aciklama": "Kuaishou'nun geliştirdiği, yüksek kaliteli ve uzun süreli video klipleri üretebilen AI video platformu. Gerçekçi hareket simülasyonuyla öne çıkar.",
+      "kategori": "video",
+      "url": "https://klingai.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🎬"
     }
   ]
 }
