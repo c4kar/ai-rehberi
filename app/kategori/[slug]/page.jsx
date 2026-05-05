@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import toolsData from "@/data/tools.json";
-import AracKarti from "@/components/AracKarti";
+import Filtre from "@/components/Filtre";
 
 export function generateStaticParams() {
   return toolsData.kategoriler.map((k) => ({ slug: k.slug }));
@@ -89,11 +89,7 @@ export default async function KategoriSayfasi({ params }) {
             <p className="text-lg text-slate-400">Bu kategoride henüz araç eklenmemiş.</p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {araclar.map((arac) => (
-              <AracKarti key={arac.id} arac={arac} />
-            ))}
-          </div>
+          <Filtre araclar={araclar} />
         )}
 
         {/* Diğer kategoriler */}

@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function AracKarti({ arac }) {
   return (
     <div className="group relative flex flex-col rounded-2xl border border-white/8 hover:border-white/18 bg-white/3 card-gradient transition-all duration-300 hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1 overflow-hidden">
@@ -27,19 +29,24 @@ export default function AracKarti({ arac }) {
         <p className="text-sm text-slate-400 leading-relaxed flex-1">{arac.aciklama}</p>
 
         {/* Alt satır */}
-        <div className="flex items-center justify-between pt-3 border-t border-white/6 mt-auto">
+        <div className="flex items-center justify-between pt-3 border-t border-white/6 mt-auto gap-2">
           <TurkceBadge varMi={arac.turkceArayuz} />
-          <a
-            href={arac.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white text-xs font-bold px-3.5 py-1.5 rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-violet-500/25 active:scale-95"
-          >
-            Siteye Git
-            <svg xmlns="http://www.w3.org/2000/svg" className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-            </svg>
-          </a>
+          <div className="flex items-center gap-2 shrink-0">
+            <Link href={`/arac/${arac.id}`} className="text-xs text-slate-500 hover:text-slate-300 font-medium transition-colors">
+              Detay
+            </Link>
+            <a
+              href={arac.affiliateUrl ?? arac.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white text-xs font-bold px-3.5 py-1.5 rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-violet-500/25 active:scale-95"
+            >
+              Siteye Git
+              <svg xmlns="http://www.w3.org/2000/svg" className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </div>
