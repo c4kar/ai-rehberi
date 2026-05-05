@@ -18,12 +18,12 @@ export async function generateMetadata({ params }) {
 }
 
 const temaBg = {
-  gorsel: "from-pink-600/20 to-transparent",
-  yazi:   "from-violet-600/20 to-transparent",
-  kod:    "from-blue-600/20 to-transparent",
-  egitim: "from-amber-600/20 to-transparent",
-  ses:    "from-emerald-600/20 to-transparent",
-  video:  "from-red-600/20 to-transparent",
+  gorsel: { glow: "from-pink-600/15",   accent: "text-pink-400",    border: "border-pink-500/20",    bg: "bg-pink-500/10"    },
+  yazi:   { glow: "from-violet-600/15", accent: "text-violet-400",  border: "border-violet-500/20",  bg: "bg-violet-500/10"  },
+  kod:    { glow: "from-blue-600/15",   accent: "text-blue-400",    border: "border-blue-500/20",    bg: "bg-blue-500/10"    },
+  egitim: { glow: "from-amber-600/15",  accent: "text-amber-400",   border: "border-amber-500/20",   bg: "bg-amber-500/10"   },
+  ses:    { glow: "from-emerald-600/15",accent: "text-emerald-400", border: "border-emerald-500/20", bg: "bg-emerald-500/10" },
+  video:  { glow: "from-red-600/15",    accent: "text-red-400",     border: "border-red-500/20",     bg: "bg-red-500/10"     },
 };
 
 export default async function KategoriSayfasi({ params }) {
@@ -33,19 +33,22 @@ export default async function KategoriSayfasi({ params }) {
 
   const araclar = toolsData.araclar.filter((a) => a.kategori === slug);
   const digerler = toolsData.kategoriler.filter((k) => k.slug !== slug);
-  const gradient = temaBg[slug] || "from-violet-600/20 to-transparent";
+  const tema = temaBg[slug] || temaBg.yazi;
+
+  const ucretsizler = araclar.filter((a) => a.ucret !== "ucretli");
+  const turkceOlanlar = araclar.filter((a) => a.turkceArayuz);
+  const populerler = araclar.filter((a) => a.etiket === "popüler");
 
   return (
     <div className="min-h-screen">
-      {/* Hero banner */}
-      <div className={`relative overflow-hidden border-b border-white/5`} style={{ background: "rgba(10,10,15,1)" }}>
-        <div className={`absolute inset-0 bg-gradient-to-br ${gradient} pointer-events-none`} />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(120,80,255,0.1),transparent)] pointer-events-none" />
+      {/* Banner */}
+      <div className="relative overflow-hidden border-b border-white/5">
+        <div className={`absolute inset-0 bg-gradient-to-br ${tema.glow} to-transparent pointer-events-none`} />
 
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-12">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-300 font-medium mb-8 transition-colors group"
+            className="inline-flex items-center gap-1.5 text-xs text-slate-600 hover:text-slate-300 font-medium mb-8 transition-colors group"
           >
             <svg className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
@@ -53,8 +56,8 @@ export default async function KategoriSayfasi({ params }) {
             Ana Sayfa
           </Link>
 
-          <div className="flex items-center gap-4">
-            <div className="w-16 h-16 rounded-2xl bg-white/8 border border-white/12 flex items-center justify-center text-4xl shadow-2xl">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+            <div className="w-16 h-16 rounded-2xl bg-white/8 border border-white/12 flex items-center justify-center text-4xl shadow-xl shrink-0">
               {kat.ikon}
             </div>
             <div>
@@ -63,17 +66,18 @@ export default async function KategoriSayfasi({ params }) {
             </div>
           </div>
 
-          {/* Meta bilgi */}
-          <div className="flex flex-wrap gap-3 mt-6">
-            <span className="px-3 py-1 rounded-full bg-white/6 border border-white/10 text-xs text-slate-300 font-medium">
-              {araclar.length} araç listelendi
-            </span>
-            <span className="px-3 py-1 rounded-full bg-white/6 border border-white/10 text-xs text-slate-300 font-medium">
-              {araclar.filter(a => a.ucret !== "ucretli").length} ücretsiz/freemium
-            </span>
-            <span className="px-3 py-1 rounded-full bg-white/6 border border-white/10 text-xs text-slate-300 font-medium">
-              {araclar.filter(a => a.turkceArayuz).length} Türkçe arayüz
-            </span>
+          {/* Stat chip'leri */}
+          <div className="flex flex-wrap gap-2.5 mt-6">
+            {[
+              { label: `${araclar.length} toplam araç`,        ikon: "📦" },
+              { label: `${ucretsizler.length} ücretsiz/freemium`, ikon: "🆓" },
+              { label: `${turkceOlanlar.length} Türkçe arayüz`,   ikon: "🇹🇷" },
+              { label: `${populerler.length} popüler`,           ikon: "🔥" },
+            ].map(({ label, ikon }) => (
+              <span key={label} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs text-slate-300 font-medium ${tema.border} ${tema.bg}`}>
+                <span>{ikon}</span> {label}
+              </span>
+            ))}
           </div>
         </div>
       </div>
@@ -94,18 +98,24 @@ export default async function KategoriSayfasi({ params }) {
 
         {/* Diğer kategoriler */}
         <div className="mt-16 pt-10 border-t border-white/6">
-          <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-4">Diğer Kategoriler</p>
+          <p className="text-xs font-bold text-slate-600 uppercase tracking-widest mb-4">Diğer Kategoriler</p>
           <div className="flex flex-wrap gap-2">
-            {digerler.map((k) => (
-              <Link
-                key={k.slug}
-                href={`/kategori/${k.slug}`}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/8 hover:border-white/18 bg-white/3 hover:bg-white/6 text-slate-400 hover:text-white text-sm font-medium transition-all"
-              >
-                <span>{k.ikon}</span>
-                {k.isim}
-              </Link>
-            ))}
+            {digerler.map((k) => {
+              const t = temaBg[k.slug] || temaBg.yazi;
+              return (
+                <Link
+                  key={k.slug}
+                  href={`/kategori/${k.slug}`}
+                  className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl border ${t.border} ${t.bg} text-slate-400 hover:text-white text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5`}
+                >
+                  <span>{k.ikon}</span>
+                  {k.isim}
+                  <span className={`text-xs ${t.accent}`}>
+                    {toolsData.araclar.filter((a) => a.kategori === k.slug).length}
+                  </span>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </div>

@@ -1,32 +1,39 @@
 export default function AracKarti({ arac }) {
   return (
-    <div className="group relative flex flex-col rounded-2xl border border-white/8 hover:border-white/15 bg-white/3 card-gradient transition-all duration-300 hover:shadow-xl hover:shadow-black/30 hover:-translate-y-1 overflow-hidden">
-      {/* Üst renkli çizgi */}
-      <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-violet-500 via-blue-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity" />
+    <div className="group relative flex flex-col rounded-2xl border border-white/8 hover:border-white/18 bg-white/3 card-gradient transition-all duration-300 hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1 overflow-hidden">
+      {/* Üst hover çizgisi */}
+      <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-violet-500 via-blue-500 to-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
+      {/* Etiket (varsa) */}
+      {arac.etiket && (
+        <div className="absolute top-3 right-3 z-10">
+          <EtiketBadge etiket={arac.etiket} />
+        </div>
+      )}
 
       <div className="p-5 flex flex-col gap-3 flex-1">
-        {/* Başlık satırı */}
-        <div className="flex items-start justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center text-xl shrink-0">
-              {arac.logo}
-            </div>
-            <h3 className="font-semibold text-white text-base leading-tight">{arac.isim}</h3>
+        {/* Başlık */}
+        <div className="flex items-start gap-3 pr-14">
+          <div className="w-11 h-11 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center text-xl shrink-0 group-hover:scale-110 transition-transform duration-300">
+            {arac.logo}
           </div>
-          <UcretBadge ucret={arac.ucret} />
+          <div className="min-w-0 pt-0.5">
+            <h3 className="font-bold text-white text-base leading-tight">{arac.isim}</h3>
+            <UcretBadge ucret={arac.ucret} />
+          </div>
         </div>
 
         {/* Açıklama */}
         <p className="text-sm text-slate-400 leading-relaxed flex-1">{arac.aciklama}</p>
 
-        {/* Alt bilgi */}
-        <div className="flex items-center justify-between pt-1 border-t border-white/5 mt-1">
+        {/* Alt satır */}
+        <div className="flex items-center justify-between pt-3 border-t border-white/6 mt-auto">
           <TurkceBadge varMi={arac.turkceArayuz} />
           <a
             href={arac.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white text-xs font-semibold px-3.5 py-1.5 rounded-lg transition-all hover:shadow-lg hover:shadow-violet-500/20"
+            className="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white text-xs font-bold px-3.5 py-1.5 rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-violet-500/25 active:scale-95"
           >
             Siteye Git
             <svg xmlns="http://www.w3.org/2000/svg" className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -39,15 +46,30 @@ export default function AracKarti({ arac }) {
   );
 }
 
+function EtiketBadge({ etiket }) {
+  const config = {
+    "popüler":   { cls: "bg-violet-500/20 text-violet-300 border-violet-500/30", icon: "🔥" },
+    "yeni":      { cls: "bg-blue-500/20 text-blue-300 border-blue-500/30",       icon: "✨" },
+    "önerilen":  { cls: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", icon: "⭐" },
+  };
+  const c = config[etiket];
+  if (!c) return null;
+  return (
+    <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${c.cls} uppercase tracking-wide`}>
+      {c.icon} {etiket}
+    </span>
+  );
+}
+
 function UcretBadge({ ucret }) {
   const config = {
-    ucretsiz: { cls: "bg-emerald-500/15 text-emerald-400 border-emerald-500/20", label: "Ücretsiz", dot: "bg-emerald-400" },
-    freemium: { cls: "bg-amber-500/15 text-amber-400 border-amber-500/20", label: "Freemium", dot: "bg-amber-400" },
-    ucretli:  { cls: "bg-rose-500/15 text-rose-400 border-rose-500/20",   label: "Ücretli",  dot: "bg-rose-400"  },
+    ucretsiz: { cls: "text-emerald-400", dot: "bg-emerald-400", label: "Ücretsiz" },
+    freemium: { cls: "text-amber-400",   dot: "bg-amber-400",   label: "Freemium" },
+    ucretli:  { cls: "text-rose-400",    dot: "bg-rose-400",    label: "Ücretli"  },
   };
   const c = config[ucret] || config.ucretli;
   return (
-    <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full border whitespace-nowrap ${c.cls}`}>
+    <span className={`inline-flex items-center gap-1 text-xs font-medium mt-0.5 ${c.cls}`}>
       <span className={`w-1.5 h-1.5 rounded-full ${c.dot}`} />
       {c.label}
     </span>
@@ -56,14 +78,12 @@ function UcretBadge({ ucret }) {
 
 function TurkceBadge({ varMi }) {
   return varMi ? (
-    <span className="inline-flex items-center gap-1 text-xs text-slate-300 font-medium">
-      <span>🇹🇷</span>
-      <span>Türkçe var</span>
+    <span className="inline-flex items-center gap-1.5 text-xs text-slate-300 font-medium">
+      <span className="text-sm">🇹🇷</span> Türkçe var
     </span>
   ) : (
-    <span className="inline-flex items-center gap-1 text-xs text-slate-600 font-medium">
-      <span>🌐</span>
-      <span>Türkçe yok</span>
+    <span className="inline-flex items-center gap-1.5 text-xs text-slate-600 font-medium">
+      <span className="text-sm">🌐</span> Türkçe yok
     </span>
   );
 }

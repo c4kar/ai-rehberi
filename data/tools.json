@@ -1,82 +1,199 @@
 {
   "kategoriler": [
     { "slug": "gorsel", "isim": "Görsel", "ikon": "🎨", "aciklama": "AI ile görsel ve illüstrasyon oluşturma araçları" },
-    { "slug": "yazi", "isim": "Yazı", "ikon": "✍️", "aciklama": "Metin yazma, düzenleme ve içerik üretme araçları" },
-    { "slug": "kod", "isim": "Kod", "ikon": "💻", "aciklama": "Yazılım geliştirme ve kod asistanı araçları" },
-    { "slug": "egitim", "isim": "Eğitim", "ikon": "📚", "aciklama": "Öğrenme ve araştırma destekli AI araçları" },
-    { "slug": "ses", "isim": "Ses", "ikon": "🎵", "aciklama": "Ses sentezi, müzik ve seslendirme araçları" },
-    { "slug": "video", "isim": "Video", "ikon": "🎬", "aciklama": "AI destekli video üretimi ve düzenleme araçları" }
+    { "slug": "yazi",   "isim": "Yazı",   "ikon": "✍️",  "aciklama": "Metin yazma, düzenleme ve içerik üretme araçları" },
+    { "slug": "kod",    "isim": "Kod",    "ikon": "💻",  "aciklama": "Yazılım geliştirme ve kod asistanı araçları" },
+    { "slug": "egitim", "isim": "Eğitim", "ikon": "📚",  "aciklama": "Öğrenme ve araştırma destekli AI araçları" },
+    { "slug": "ses",    "isim": "Ses",    "ikon": "🎵",  "aciklama": "Ses sentezi, müzik ve seslendirme araçları" },
+    { "slug": "video",  "isim": "Video",  "ikon": "🎬",  "aciklama": "AI destekli video üretimi ve düzenleme araçları" }
   ],
   "araclar": [
     {
       "id": "chatgpt",
       "isim": "ChatGPT",
-      "aciklama": "OpenAI tarafından geliştirilen, metin tabanlı sorulara doğal dilde yanıt veren güçlü dil modeli. İçerik yazma, özetleme, çeviri ve sohbet konularında kullanılır.",
+      "aciklama": "OpenAI tarafından geliştirilen, metin tabanlı sorulara doğal dilde yanıt veren güçlü dil modeli. İçerik yazma, özetleme, çeviri ve sohbet için kullanılır.",
       "kategori": "yazi",
       "url": "https://chat.openai.com",
       "ucret": "freemium",
       "turkceArayuz": true,
+      "etiket": "popüler",
       "logo": "💬"
-    },
-    {
-      "id": "midjourney",
-      "isim": "Midjourney",
-      "aciklama": "Discord üzerinden çalışan, metin açıklamalarından yüksek kaliteli sanatsal görseller üreten AI aracı. Sanat, tasarım ve konsept görseller için idealdir.",
-      "kategori": "gorsel",
-      "url": "https://www.midjourney.com",
-      "ucret": "ucretli",
-      "turkceArayuz": false,
-      "logo": "🖼️"
     },
     {
       "id": "claude",
       "isim": "Claude",
-      "aciklama": "Anthropic'in geliştirdiği, uzun belgeler analiz edebilen, güvenli ve nüanslı yanıtlar üretebilen gelişmiş dil modeli. Kodlama, analiz ve yazarlık görevlerinde güçlüdür.",
+      "aciklama": "Anthropic'in geliştirdiği, uzun belgeler analiz edebilen ve güvenli yanıtlar üreten gelişmiş dil modeli. Kodlama, analiz ve yazarlık görevlerinde güçlüdür.",
       "kategori": "yazi",
       "url": "https://claude.ai",
       "ucret": "freemium",
-      "turkceArayuz": false,
+      "turkceArayuz": true,
+      "etiket": "popüler",
       "logo": "🤖"
     },
     {
       "id": "gemini",
       "isim": "Gemini",
-      "aciklama": "Google'ın geliştirdiği çok modlu AI modeli. Metin, görsel ve ses gibi farklı içerikleri anlayıp işleyebilir; Google hizmetleriyle entegre çalışır.",
-      "kategori": "egitim",
+      "aciklama": "Google'ın geliştirdiği çok modlu AI modeli. Metin, görsel ve ses içeriklerini anlayıp işleyebilir; Google hizmetleriyle tam entegre çalışır.",
+      "kategori": "yazi",
       "url": "https://gemini.google.com",
       "ucret": "freemium",
       "turkceArayuz": true,
+      "etiket": "popüler",
       "logo": "✨"
     },
     {
-      "id": "perplexity",
-      "isim": "Perplexity",
-      "aciklama": "Gerçek zamanlı web araması yapabilen AI destekli arama motoru. Sorulara kaynaklı, özetlenmiş yanıtlar verir; araştırma ve bilgiye hızlı erişim için mükemmeldir.",
-      "kategori": "egitim",
-      "url": "https://www.perplexity.ai",
+      "id": "grok",
+      "isim": "Grok",
+      "aciklama": "xAI tarafından geliştirilen, X (Twitter) ile entegre çalışan ve gerçek zamanlı internet erişimine sahip büyük dil modeli.",
+      "kategori": "yazi",
+      "url": "https://grok.com",
       "ucret": "freemium",
       "turkceArayuz": false,
-      "logo": "🔍"
-    },
-    {
-      "id": "canva-ai",
-      "isim": "Canva AI",
-      "aciklama": "Canva'nın entegre AI araçları ile metin açıklamasından görsel, sunum ve tasarım üretebilirsiniz. Türkçe arayüzü ile kolay kullanım sunar.",
-      "kategori": "gorsel",
-      "url": "https://www.canva.com",
-      "ucret": "freemium",
-      "turkceArayuz": true,
-      "logo": "🎭"
+      "etiket": "yeni",
+      "logo": "⚡"
     },
     {
       "id": "gamma",
       "isim": "Gamma",
-      "aciklama": "AI destekli sunum ve belge oluşturma platformu. Sadece bir konu yazarak profesyonel slaytlar, dökümanlar ve web sayfaları oluşturabilirsiniz.",
+      "aciklama": "AI destekli sunum ve belge oluşturma platformu. Bir konu yazarak saniyeler içinde profesyonel slaytlar ve web sayfaları oluşturabilirsiniz.",
       "kategori": "yazi",
       "url": "https://gamma.app",
       "ucret": "freemium",
       "turkceArayuz": false,
+      "etiket": null,
       "logo": "📊"
+    },
+    {
+      "id": "notion-ai",
+      "isim": "Notion AI",
+      "aciklama": "Notion'ın içine gömülü AI asistanı. Yazı özetleme, iyileştirme, taslak oluşturma ve aksiyon maddeleri çıkarma gibi görevleri not ortamında gerçekleştirir.",
+      "kategori": "yazi",
+      "url": "https://www.notion.com/product/ai",
+      "ucret": "ucretli",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "📝"
+    },
+    {
+      "id": "midjourney",
+      "isim": "Midjourney",
+      "aciklama": "Metin açıklamalarından yüksek kaliteli sanatsal görseller üreten AI aracı. Web arayüzü ve Discord üzerinden kullanılabilir.",
+      "kategori": "gorsel",
+      "url": "https://www.midjourney.com",
+      "ucret": "ucretli",
+      "turkceArayuz": false,
+      "etiket": "popüler",
+      "logo": "🖼️"
+    },
+    {
+      "id": "dalle",
+      "isim": "DALL·E 3",
+      "aciklama": "OpenAI'nin görsel üretim modeli. ChatGPT Plus ile entegre çalışır; metin açıklamalarından gerçekçi ve yaratıcı görseller oluşturur.",
+      "kategori": "gorsel",
+      "url": "https://openai.com/dall-e-3",
+      "ucret": "freemium",
+      "turkceArayuz": true,
+      "etiket": null,
+      "logo": "🎨"
+    },
+    {
+      "id": "canva-ai",
+      "isim": "Canva AI",
+      "aciklama": "Canva'nın entegre AI araçları ile metin açıklamasından görsel, sunum ve tasarım üretebilirsiniz. Tam Türkçe arayüz desteği mevcuttur.",
+      "kategori": "gorsel",
+      "url": "https://www.canva.com",
+      "ucret": "freemium",
+      "turkceArayuz": true,
+      "etiket": "önerilen",
+      "logo": "🎭"
+    },
+    {
+      "id": "adobe-firefly",
+      "isim": "Adobe Firefly",
+      "aciklama": "Adobe'nin üretici AI platformu. Telif hakkı güvenli görsel üretimi, metin efektleri ve Photoshop entegrasyonu ile yaratıcı iş akışlarını hızlandırır.",
+      "kategori": "gorsel",
+      "url": "https://firefly.adobe.com",
+      "ucret": "freemium",
+      "turkceArayuz": true,
+      "etiket": null,
+      "logo": "🔥"
+    },
+    {
+      "id": "leonardo-ai",
+      "isim": "Leonardo AI",
+      "aciklama": "Oyun sanatı, ürün görseli ve karakter tasarımı için optimize edilmiş AI görsel oluşturma platformu. Özel model eğitimi de destekler.",
+      "kategori": "gorsel",
+      "url": "https://leonardo.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🦁"
+    },
+    {
+      "id": "github-copilot",
+      "isim": "GitHub Copilot",
+      "aciklama": "GitHub ve OpenAI iş birliğiyle geliştirilen gerçek zamanlı kod öneri sistemi. VS Code ve JetBrains gibi popüler editörlerle entegre çalışır.",
+      "kategori": "kod",
+      "url": "https://github.com/features/copilot",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "popüler",
+      "logo": "🐙"
+    },
+    {
+      "id": "cursor",
+      "isim": "Cursor",
+      "aciklama": "AI öncelikli kod editörü. Kod tabanınızı anlayan bir asistanla sohbet ederek değişiklik yapabilir, hata ayıklayabilir ve yeni özellikler ekleyebilirsiniz.",
+      "kategori": "kod",
+      "url": "https://www.cursor.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🖱️"
+    },
+    {
+      "id": "v0",
+      "isim": "v0 by Vercel",
+      "aciklama": "Metin açıklamasından React ve Tailwind bileşenleri üreten AI kod aracı. Tasarımdan koda geçişi saniyeler içinde tamamlar.",
+      "kategori": "kod",
+      "url": "https://v0.dev",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "▲"
+    },
+    {
+      "id": "perplexity",
+      "isim": "Perplexity",
+      "aciklama": "Gerçek zamanlı web araması yapabilen AI destekli arama motoru. Sorulara kaynaklı ve özetlenmiş yanıtlar verir; araştırma için mükemmeldir.",
+      "kategori": "egitim",
+      "url": "https://www.perplexity.ai",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "popüler",
+      "logo": "🔍"
+    },
+    {
+      "id": "notebooklm",
+      "isim": "NotebookLM",
+      "aciklama": "Google'ın geliştirdiği, kendi belgelerinizi yükleyip üzerinde sorular sorabileceğiniz AI araştırma asistanı. Podcast özeti ve kaynak analizi sunar.",
+      "kategori": "egitim",
+      "url": "https://notebooklm.google.com",
+      "ucret": "ucretsiz",
+      "turkceArayuz": false,
+      "etiket": "önerilen",
+      "logo": "📓"
+    },
+    {
+      "id": "khanmigo",
+      "isim": "Khanmigo",
+      "aciklama": "Khan Academy'nin AI eğitim asistanı. Öğrencilere Sokrates yöntemiyle rehberlik ederek matematik, fen ve edebiyat gibi konularda öğrenmeyi destekler.",
+      "kategori": "egitim",
+      "url": "https://www.khanacademy.org/khan-labs",
+      "ucret": "ucretsiz",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🎓"
     },
     {
       "id": "elevenlabs",
@@ -86,27 +203,63 @@
       "url": "https://elevenlabs.io",
       "ucret": "freemium",
       "turkceArayuz": false,
+      "etiket": "popüler",
       "logo": "🎙️"
     },
     {
-      "id": "github-copilot",
-      "isim": "GitHub Copilot",
-      "aciklama": "GitHub ve OpenAI iş birliğiyle geliştirilen, gerçek zamanlı kod öneri sistemi. VS Code, JetBrains gibi editörlere entegre çalışarak yazılım geliştiricilerin verimliliğini artırır.",
-      "kategori": "kod",
-      "url": "https://github.com/features/copilot",
-      "ucret": "ucretli",
+      "id": "suno",
+      "isim": "Suno",
+      "aciklama": "Metin açıklamasından sözlü müzik parçaları oluşturan AI aracı. Tür, tempo ve ruh hali belirterek profesyonel kalitede şarkılar üretir.",
+      "kategori": "ses",
+      "url": "https://suno.com",
+      "ucret": "freemium",
       "turkceArayuz": false,
-      "logo": "🐙"
+      "etiket": "yeni",
+      "logo": "🎶"
+    },
+    {
+      "id": "udio",
+      "isim": "Udio",
+      "aciklama": "Yapay zeka destekli müzik üretim platformu. Kısa bir açıklamadan enstrümantal veya sözlü, stüdyo kalitesinde müzik parçaları oluşturur.",
+      "kategori": "ses",
+      "url": "https://www.udio.com",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": null,
+      "logo": "🎸"
     },
     {
       "id": "runway",
       "isim": "Runway",
-      "aciklama": "Metin veya görsellerden video oluşturabilen, video düzenleme ve efekt ekleme imkânı sunan AI video platformu. Film yapımcıları ve içerik üreticileri için güçlü araçlar barındırır.",
+      "aciklama": "Metin veya görsellerden video oluşturabilen, video düzenleme ve efekt ekleme imkânı sunan AI video platformu. Film yapımcıları için güçlü araçlar barındırır.",
       "kategori": "video",
       "url": "https://runwayml.com",
       "ucret": "freemium",
       "turkceArayuz": false,
+      "etiket": "popüler",
       "logo": "🎥"
+    },
+    {
+      "id": "capcut-ai",
+      "isim": "CapCut AI",
+      "aciklama": "ByteDance'ın geliştirdiği AI destekli video düzenleme uygulaması. Otomatik altyazı, ses efektleri, sahne geçişleri ve Türkçe arayüz desteği sunar.",
+      "kategori": "video",
+      "url": "https://www.capcut.com",
+      "ucret": "freemium",
+      "turkceArayuz": true,
+      "etiket": "önerilen",
+      "logo": "✂️"
+    },
+    {
+      "id": "pika",
+      "isim": "Pika",
+      "aciklama": "Metin veya görsel girdisinden kısa, etkileyici videolar üreten yapay zeka platformu. Hareket efektleri ve video düzenleme araçlarıyla içerik üretimini kolaylaştırır.",
+      "kategori": "video",
+      "url": "https://pika.art",
+      "ucret": "freemium",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "⚡"
     }
   ]
 }
