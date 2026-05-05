@@ -14,11 +14,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="tr" className="h-full">
-      <body className="min-h-full flex flex-col bg-slate-50">
+      <body className="min-h-full flex flex-col" style={{ background: "#0a0a0f", color: "#e2e8f0" }}>
         <Header />
         <main className="flex-1">{children}</main>
-        <footer className="bg-white border-t border-gray-100 text-center text-sm text-gray-400 py-6 mt-12">
-          © 2025 AI Rehberi — Türkçe Yapay Zeka Araçları Rehberi
+        <footer className="border-t border-white/5 mt-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
+            <div className="flex items-center gap-2">
+              <span>🤖</span>
+              <span className="font-semibold text-slate-500">AI Rehberi</span>
+              <span>— Türkçe Yapay Zeka Araçları</span>
+            </div>
+            <span>© 2025 · Tüm hakları saklıdır</span>
+          </div>
         </footer>
       </body>
     </html>
