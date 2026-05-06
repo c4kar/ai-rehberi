@@ -1336,7 +1336,7 @@
       "kategori": "kod",
       "url": "https://claude.com/product/claude-code",
       "ucret": "ucretli",
-      "turkceArayuz": false,
+      "turkceArayuz": true,
       "etiket": "yeni",
       "logo": "🤖"
     }
