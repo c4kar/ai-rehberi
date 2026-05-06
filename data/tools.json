@@ -1,11 +1,41 @@
 {
   "kategoriler": [
-    { "slug": "gorsel", "isim": "Görsel", "ikon": "🎨", "aciklama": "AI ile görsel ve illüstrasyon oluşturma araçları" },
-    { "slug": "yazi",   "isim": "Yazı",   "ikon": "✍️",  "aciklama": "Metin yazma, düzenleme ve içerik üretme araçları" },
-    { "slug": "kod",    "isim": "Kod",    "ikon": "💻",  "aciklama": "Yazılım geliştirme ve kod asistanı araçları" },
-    { "slug": "egitim", "isim": "Eğitim", "ikon": "📚",  "aciklama": "Öğrenme ve araştırma destekli AI araçları" },
-    { "slug": "ses",    "isim": "Ses",    "ikon": "🎵",  "aciklama": "Ses sentezi, müzik ve seslendirme araçları" },
-    { "slug": "video",  "isim": "Video",  "ikon": "🎬",  "aciklama": "AI destekli video üretimi ve düzenleme araçları" }
+    {
+      "slug": "gorsel",
+      "isim": "Görsel",
+      "ikon": "🎨",
+      "aciklama": "AI ile görsel ve illüstrasyon oluşturma araçları"
+    },
+    {
+      "slug": "yazi",
+      "isim": "Yazı",
+      "ikon": "✍️",
+      "aciklama": "Metin yazma, düzenleme ve içerik üretme araçları"
+    },
+    {
+      "slug": "kod",
+      "isim": "Kod",
+      "ikon": "💻",
+      "aciklama": "Yazılım geliştirme ve kod asistanı araçları"
+    },
+    {
+      "slug": "egitim",
+      "isim": "Eğitim",
+      "ikon": "📚",
+      "aciklama": "Öğrenme ve araştırma destekli AI araçları"
+    },
+    {
+      "slug": "ses",
+      "isim": "Ses",
+      "ikon": "🎵",
+      "aciklama": "Ses sentezi, müzik ve seslendirme araçları"
+    },
+    {
+      "slug": "video",
+      "isim": "Video",
+      "ikon": "🎬",
+      "aciklama": "AI destekli video üretimi ve düzenleme araçları"
+    }
   ],
   "araclar": [
     {
@@ -17,9 +47,20 @@
         "Ücretsiz sürüm GPT-3.5 ile temel görevleri yerine getirirken, ChatGPT Plus aboneliği GPT-4o modeline, görsel analiz özelliğine, dosya yükleme ve DALL·E 3 ile görsel üretim kapasitesine erişim sağlar. Türkçe dil desteği oldukça gelişmiş olup Türkçe komut ve sohbet tam anlamıyla desteklenmektedir.",
         "ChatGPT, yazarlar, öğrenciler, geliştiriciler ve iş profesyonelleri için vazgeçilmez bir araç hâline gelmiştir. Özellikle içerik üretimi, fikir geliştirme ve araştırma aşamalarında rakipsiz verimlilik sunar. API erişimi sayesinde kendi uygulamalarınıza da entegre edebilirsiniz."
       ],
-      "ozellikler": ["GPT-4o dil modeli", "Görsel analiz ve üretim", "Türkçe tam destek", "Dosya & PDF analizi", "Özelleştirilebilir GPT'ler", "Web araması (Plus)"],
+      "ozellikler": [
+        "GPT-4o dil modeli",
+        "Görsel analiz ve üretim",
+        "Türkçe tam destek",
+        "Dosya & PDF analizi",
+        "Özelleştirilebilir GPT'ler",
+        "Web araması (Plus)"
+      ],
       "fiyatDetay": "Ücretsiz: GPT-4o mini | Plus: $20/ay – GPT-4o, DALL·E, Dosya analizi | Team: $25/kullanıcı/ay",
-      "alternatifler": ["claude", "gemini", "copilot"],
+      "alternatifler": [
+        "claude",
+        "gemini",
+        "copilot"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://chat.openai.com",
@@ -37,9 +78,20 @@
         "Claude'un en öne çıkan özelliği 'Constitutional AI' yaklaşımıyla oluşturulmuş güvenli ve dürüst yanıt verme kabiliyetidir. Zararlı içerik üretmekten kaçınırken nüanslı, dürüst ve faydalı cevaplar üretir. Türkçe desteği güçlüdür; Türkçe komut ve sohbet akıcı biçimde çalışmaktadır.",
         "Yazılım geliştiriciler, araştırmacılar ve içerik üreticileri tarafından yoğun kullanılan Claude, özellikle uzun form içerik yazımı, kod inceleme ve karmaşık analiz görevlerinde ChatGPT'ye güçlü bir alternatif oluşturur. Claude.ai Pro aboneliği öncelikli erişim ve daha fazla kullanım kotası sunar."
       ],
-      "ozellikler": ["200K token bağlam", "Türkçe tam destek", "PDF & belge analizi", "Güvenli yanıt motoru", "Kod yazma & inceleme", "Claude.ai Projects"],
+      "ozellikler": [
+        "200K token bağlam",
+        "Türkçe tam destek",
+        "PDF & belge analizi",
+        "Güvenli yanıt motoru",
+        "Kod yazma & inceleme",
+        "Claude.ai Projects"
+      ],
       "fiyatDetay": "Ücretsiz: Günlük sınırlı kullanım | Pro: $20/ay – Öncelikli erişim, Claude 3.5 Sonnet | Team: $25/kullanıcı/ay",
-      "alternatifler": ["chatgpt", "gemini", "copilot"],
+      "alternatifler": [
+        "chatgpt",
+        "gemini",
+        "copilot"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://claude.ai",
@@ -57,9 +109,20 @@
         "Gemini Ultra, Pro ve Nano olmak üç farklı boyutta sunulan model; Google Workspace kullanıcılarına otomatik e-posta özetleme, toplantı notları oluşturma ve belge analizi gibi iş akışı özellikleri sağlar. Türkçe arayüz ve içerik üretimi tam olarak desteklenmektedir.",
         "Arama motoru entegrasyonu sayesinde Gemini, güncel web bilgisine gerçek zamanlı erişebilir. Öğrenciler ve araştırmacılar için Google Scholar entegrasyonu ve kaynak doğrulama özellikleri özellikle değerlidir. Gemini Advanced, en güçlü Ultra 1.0 modeline erişim sağlar."
       ],
-      "ozellikler": ["Multimodal (metin+görsel+ses)", "Google Workspace entegrasyonu", "Gerçek zamanlı web araması", "Türkçe tam destek", "Gemini Advanced (Ultra model)", "Google Drive dosya analizi"],
+      "ozellikler": [
+        "Multimodal (metin+görsel+ses)",
+        "Google Workspace entegrasyonu",
+        "Gerçek zamanlı web araması",
+        "Türkçe tam destek",
+        "Gemini Advanced (Ultra model)",
+        "Google Drive dosya analizi"
+      ],
       "fiyatDetay": "Ücretsiz: Gemini 1.5 Flash | Advanced: $19.99/ay – Ultra model, Google One 2TB | Workspace: $30/kullanıcı/ay",
-      "alternatifler": ["chatgpt", "claude", "copilot"],
+      "alternatifler": [
+        "chatgpt",
+        "claude",
+        "copilot"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://gemini.google.com",
@@ -77,9 +140,20 @@
         "Grok 2 ve Grok 3 modelleriyle matematik, kodlama ve akıl yürütme alanlarında rekabetçi performans sunar. Rakiplerine kıyasla daha az sansürlü yaklaşımı ve mizahi ton kullanabilme yeteneği, platformu diğer AI asistanlarından ayırt eder.",
         "X Premium aboneliği olan kullanıcılar Grok'a doğrudan X uygulamasından erişebilir. Ayrıca grok.com üzerinden bağımsız olarak kullanılabilmektedir. Görsel üretim özelliği de mevcut olup Flux tabanlı görseller oluşturabilir."
       ],
-      "ozellikler": ["X/Twitter gerçek zamanlı veri", "Grok 3 dil modeli", "Görsel üretim (Flux)", "Sansürsüz yanıt modu", "Derin araştırma modu", "Sesi metne çevirme"],
+      "ozellikler": [
+        "X/Twitter gerçek zamanlı veri",
+        "Grok 3 dil modeli",
+        "Görsel üretim (Flux)",
+        "Sansürsüz yanıt modu",
+        "Derin araştırma modu",
+        "Sesi metne çevirme"
+      ],
       "fiyatDetay": "Ücretsiz: Sınırlı erişim | X Premium: $8/ay – Grok erişimi dahil | X Premium+: $16/ay – Gelişmiş özellikler",
-      "alternatifler": ["chatgpt", "claude", "perplexity"],
+      "alternatifler": [
+        "chatgpt",
+        "claude",
+        "perplexity"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://grok.com",
@@ -97,9 +171,20 @@
         "Edge tarayıcısında kenar çubuğu olarak erişilebilen Copilot, gezindiğiniz web sayfasını anlayarak bağlamsal öneriler sunabilir. DALL·E 3 ile görsel üretimi ve web araması ile gerçek zamanlı bilgiye erişim ücretsiz kullanıcılara da açıktır.",
         "Microsoft 365 Copilot aboneliği Word belgelerini otomatik taslağa dönüştürme, Excel'de veri analizi ve PowerPoint slayt oluşturma özelliklerini kapsar. Türkçe arayüz ve içerik üretimi tam anlamıyla desteklenmektedir. Öğrenciler ve ofis kullanıcıları için en verimli AI araçlarından biridir."
       ],
-      "ozellikler": ["Bing web araması entegrasyonu", "DALL·E 3 görsel üretimi", "Microsoft 365 entegrasyonu", "Türkçe tam destek", "Windows 11 yerleşik", "Ücretsiz GPT-4 erişimi"],
+      "ozellikler": [
+        "Bing web araması entegrasyonu",
+        "DALL·E 3 görsel üretimi",
+        "Microsoft 365 entegrasyonu",
+        "Türkçe tam destek",
+        "Windows 11 yerleşik",
+        "Ücretsiz GPT-4 erişimi"
+      ],
       "fiyatDetay": "Ücretsiz: GPT-4, Bing arama, DALL·E | Copilot Pro: $20/ay – M365 entegrasyonu, öncelik | M365 Copilot: $30/kullanıcı/ay",
-      "alternatifler": ["chatgpt", "gemini", "claude"],
+      "alternatifler": [
+        "chatgpt",
+        "gemini",
+        "claude"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://copilot.microsoft.com",
@@ -117,9 +202,20 @@
         "Modelin en dikkat çekici özelliği, benzer performansı çok daha düşük hesaplama maliyetiyle sağlamasıdır. DeepSeek, uygun maliyetli altyapısı sayesinde AI demokratizasyonuna önemli katkı sağlamaktadır. API erişimi, geliştiriciler için son derece rekabetçi fiyat noktasında sunulmaktadır.",
         "chat.deepseek.com üzerinden ücretsiz erişilebilen platform, Türkçe metin üretimi ve anlamasında iyi performans sergilemektedir. Açık kaynak yapısı sayesinde yerel olarak da çalıştırılabilmekte; bu özellik gizlilik odaklı kullanıcılar için önemli bir avantaj sunmaktadır."
       ],
-      "ozellikler": ["Açık kaynak model", "Ücretsiz kullanım", "Güçlü matematik & kodlama", "Düşük maliyetli API", "Yerel çalıştırma imkânı", "DeepSeek-R1 akıl yürütme"],
+      "ozellikler": [
+        "Açık kaynak model",
+        "Ücretsiz kullanım",
+        "Güçlü matematik & kodlama",
+        "Düşük maliyetli API",
+        "Yerel çalıştırma imkânı",
+        "DeepSeek-R1 akıl yürütme"
+      ],
       "fiyatDetay": "Ücretsiz: Tam erişim | API: $0.14/1M token giriş, $0.28/1M token çıkış (çok uygun fiyatlı)",
-      "alternatifler": ["chatgpt", "claude", "gemini"],
+      "alternatifler": [
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://chat.deepseek.com",
@@ -137,9 +233,20 @@
         "Sohbet geçmişi olan sosyal ağlarla entegrasyonu sayesinde Meta AI, arkadaşlarınızla paylaşabileceğiniz içerikler önerebilir, grup sohbetlerine katılabilir ve görsel oluşturabilir. Imagine özelliği ile metin açıklamasından gerçekçi görseller üretebilirsiniz.",
         "Bağımsız olarak meta.ai adresinden de erişilebilen platform, Türkçe içerik üretimini desteklemektedir. Ücretsiz olması ve geniş platform entegrasyonu, Meta AI'ı gündelik kullanım için kolay erişilebilir bir seçenek yapmaktadır."
       ],
-      "ozellikler": ["WhatsApp/Instagram entegrasyonu", "Imagine görsel üretimi", "Llama 3 modeli", "Ücretsiz tam erişim", "Sosyal medya entegrasyonu", "Gerçek zamanlı web araması"],
+      "ozellikler": [
+        "WhatsApp/Instagram entegrasyonu",
+        "Imagine görsel üretimi",
+        "Llama 3 modeli",
+        "Ücretsiz tam erişim",
+        "Sosyal medya entegrasyonu",
+        "Gerçek zamanlı web araması"
+      ],
       "fiyatDetay": "Tamamen Ücretsiz — WhatsApp, Instagram, Facebook ve meta.ai üzerinden erişilebilir",
-      "alternatifler": ["chatgpt", "gemini", "copilot"],
+      "alternatifler": [
+        "chatgpt",
+        "gemini",
+        "copilot"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://ai.meta.com",
@@ -157,9 +264,20 @@
         "Oluşturulan sunumlar web tabanlı olarak paylaşılabilir; dinleyiciler yorumlarını ve tepkilerini canlı olarak sunuma ekleyebilir. Mevcut PowerPoint dosyalarınızı içe aktararak AI ile iyileştirme de mümkündür. Analitik panel sayesinde sunumunuzun kaç kişi tarafından izlendiğini takip edebilirsiniz.",
         "Gamma'nın ücretsiz planı 400 AI kredisi ile başlar. Eğitimciler, iş geliştiriciler ve danışmanlar arasında hızla popülerleşen platform, özellikle müşteri sunumları ve pitch deck'ler için tercih edilmektedir."
       ],
-      "ozellikler": ["Metin→Sunum dönüşümü", "Web tabanlı paylaşım", "PowerPoint içe aktarma", "Canlı analitik", "Özelleştirilebilir temalar", "Takım iş birliği"],
+      "ozellikler": [
+        "Metin→Sunum dönüşümü",
+        "Web tabanlı paylaşım",
+        "PowerPoint içe aktarma",
+        "Canlı analitik",
+        "Özelleştirilebilir temalar",
+        "Takım iş birliği"
+      ],
       "fiyatDetay": "Ücretsiz: 400 AI kredisi | Plus: $8/ay – Sınırsız AI, özel alan | Pro: $15/ay – Gelişmiş analitik",
-      "alternatifler": ["notion-ai", "copyai", "chatgpt"],
+      "alternatifler": [
+        "notion-ai",
+        "copyai",
+        "chatgpt"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://gamma.app",
@@ -177,9 +295,20 @@
         "Notion AI'ın en güçlü yönü, çalışma alanınızdaki tüm sayfa ve veritabanlarını anlayan bağlamsal zekâsıdır. 'Q4 satış hedeflerini özetle' veya 'Bu toplantı notlarından aksiyon maddelerini çıkar' gibi komutlar doğrudan çalışma alanınız üzerinde işlev görür.",
         "Notion kullanıcıları için ek ücretle satın alınan AI eklentisi, özellikle içerik ekipleri, proje yöneticileri ve araştırmacılar tarafından verimliliği artırmak amacıyla kullanılmaktadır. Türkçe içerik üretimini desteklese de arayüz İngilizce olarak sunulmaktadır."
       ],
-      "ozellikler": ["Belge özetleme", "Aksiyon maddesi çıkarma", "Çalışma alanı AI araması", "Yazı tonu değiştirme", "Otomatik taslak oluşturma", "Veritabanı ile AI entegrasyonu"],
+      "ozellikler": [
+        "Belge özetleme",
+        "Aksiyon maddesi çıkarma",
+        "Çalışma alanı AI araması",
+        "Yazı tonu değiştirme",
+        "Otomatik taslak oluşturma",
+        "Veritabanı ile AI entegrasyonu"
+      ],
       "fiyatDetay": "Notion ücretsiz/artı planına ek: AI $10/üye/ay – Tüm AI özellikleri dahil",
-      "alternatifler": ["chatgpt", "gamma", "copyai"],
+      "alternatifler": [
+        "chatgpt",
+        "gamma",
+        "copyai"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://www.notion.com/product/ai",
@@ -197,9 +326,20 @@
         "GTM AI Platform özelliğiyle satış süreçlerini de otomatikleştiren platform; potansiyel müşteri kişiselleştirmesi, rekabetçi analiz ve mesaj geliştirme konularında otomasyon sağlar. Mevcut marka sesinizi öğrenerek tutarlı içerik üretebilir.",
         "Bireysel kullanıcıdan kurumsal ekiplere kadar geniş bir kullanıcı kitlesine hitap eden Copy.ai, özellikle içerik stratejisti, dijital pazarlamacı ve girişimciler tarafından tercih edilmektedir. Türkçe içerik üretimini desteklemektedir."
       ],
-      "ozellikler": ["90+ içerik şablonu", "Marka sesi öğrenme", "Sosyal medya içerikleri", "Çok dilli içerik", "GTM satış otomasyonu", "Ekip iş birliği"],
+      "ozellikler": [
+        "90+ içerik şablonu",
+        "Marka sesi öğrenme",
+        "Sosyal medya içerikleri",
+        "Çok dilli içerik",
+        "GTM satış otomasyonu",
+        "Ekip iş birliği"
+      ],
       "fiyatDetay": "Ücretsiz: 2.000 kelime/ay | Starter: $36/ay – Sınırsız kelime | Advanced: $186/ay – Otomasyon workflows",
-      "alternatifler": ["chatgpt", "notion-ai", "gamma"],
+      "alternatifler": [
+        "chatgpt",
+        "notion-ai",
+        "gamma"
+      ],
       "affiliateUrl": null,
       "kategori": "yazi",
       "url": "https://www.copy.ai",
@@ -217,9 +357,20 @@
         "V6.1 modeliyle gerçekçilik, aydınlatma ve anatomi konularında rakiplerinin önüne geçen Midjourney, özellikle kavramsal sanat, karakter tasarımı, mimari görselleştirme ve illüstrasyon alanlarında profesyoneller tarafından yaygın biçimde kullanılmaktadır. --style, --ar (en-boy oranı) ve --v (versiyon) parametreleriyle ince ayar yapılabilir.",
         "Midjourney ücretsiz deneme sürümü sunmamakta olup tüm planlar ücretlidir. Ancak üretilen görsellerin kalitesi, bu ücreti fazlasıyla karşıladığını düşündüren bir kullanıcı kitlesi oluşturmuştur. Görsel hakları Basic ve Standard planlarda kişisel kullanımla sınırlı iken Pro ve Mega planlarda ticari kullanım hakkı da dahildir."
       ],
-      "ozellikler": ["V6.1 en güncel model", "Sinematik görsel kalitesi", "Web arayüzü & Discord", "Kişiselleştirilmiş stil hafızası", "Yüksek çözünürlük upscale", "Ticari kullanım hakkı (Pro+)"],
+      "ozellikler": [
+        "V6.1 en güncel model",
+        "Sinematik görsel kalitesi",
+        "Web arayüzü & Discord",
+        "Kişiselleştirilmiş stil hafızası",
+        "Yüksek çözünürlük upscale",
+        "Ticari kullanım hakkı (Pro+)"
+      ],
       "fiyatDetay": "Basic: $10/ay – 200 görsel | Standard: $30/ay – Sınırsız sakin mod | Pro: $60/ay – Hızlı mod, gizli | Mega: $120/ay",
-      "alternatifler": ["dalle", "adobe-firefly", "leonardo-ai"],
+      "alternatifler": [
+        "dalle",
+        "adobe-firefly",
+        "leonardo-ai"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://www.midjourney.com",
@@ -237,9 +388,20 @@
         "ChatGPT Plus veya Team aboneliği olan kullanıcılar, sohbet penceresinden 'bir kedi çiz' gibi basit komutlarla anında görsel üretebilir. ChatGPT'nin dil anlama kapasitesi sayesinde DALL·E 3'e verilen komutlar otomatik olarak zenginleştirilip optimize edilmektedir.",
         "Üretilen tüm görseller ticari kullanım hakkı içermekte olup OpenAI'nin kullanım politikasına uygun içerikler için herhangi bir ek ücret gerektirmez. API erişimiyle uygulamalara entegre de edilebilen DALL·E 3, reklam, sosyal medya ve içerik tasarımı alanlarında pratik bir tercih sunar."
       ],
-      "ozellikler": ["ChatGPT entegrasyonu", "Ticari kullanım hakkı", "Metin görselde doğru render", "1024x1024 ve üzeri çözünürlük", "Otomatik prompt iyileştirme", "API erişimi"],
+      "ozellikler": [
+        "ChatGPT entegrasyonu",
+        "Ticari kullanım hakkı",
+        "Metin görselde doğru render",
+        "1024x1024 ve üzeri çözünürlük",
+        "Otomatik prompt iyileştirme",
+        "API erişimi"
+      ],
       "fiyatDetay": "ChatGPT Plus: $20/ay dahil | API: $0.040-0.080 / görsel (çözünürlüğe göre değişir)",
-      "alternatifler": ["midjourney", "adobe-firefly", "bing-image"],
+      "alternatifler": [
+        "midjourney",
+        "adobe-firefly",
+        "bing-image"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://openai.com/dall-e-3",
@@ -257,9 +419,20 @@
         "Türkçe arayüzü ile en erişilebilir AI araçlarından biri olan Canva AI, sosyal medya grafikleri, sunum, afiş, kartvizit ve video içerik üretimini tek platformda bir araya getirir. Magic Studio özelliğiyle tüm AI araçlarına merkezi bir noktadan ulaşabilirsiniz.",
         "Canva Free planında bile bazı AI özelliklerine sınırlı erişim bulunmaktadır. Pro aboneliği ise görsel üretim, arkaplan kaldırma ve içerik genişletme gibi ileri düzey AI özelliklerinin tamamını kapsamaktadır. Küçük işletme sahipleri, sosyal medya yöneticileri ve eğitimciler için ideal bir araçtır."
       ],
-      "ozellikler": ["Metin → Görsel üretimi", "Türkçe tam arayüz", "Arkaplan kaldırma", "Sihirli Tasarım şablonları", "Video & animasyon", "150M+ şablon kütüphanesi"],
+      "ozellikler": [
+        "Metin → Görsel üretimi",
+        "Türkçe tam arayüz",
+        "Arkaplan kaldırma",
+        "Sihirli Tasarım şablonları",
+        "Video & animasyon",
+        "150M+ şablon kütüphanesi"
+      ],
       "fiyatDetay": "Ücretsiz: Temel AI araçları | Pro: $12.99/ay – Sınırsız AI, 1TB depolama | Teams: $14.99/kullanıcı/ay",
-      "alternatifler": ["adobe-firefly", "dalle", "midjourney"],
+      "alternatifler": [
+        "adobe-firefly",
+        "dalle",
+        "midjourney"
+      ],
       "affiliateUrl": "https://www.canva.com/affiliates/",
       "kategori": "gorsel",
       "url": "https://www.canva.com",
@@ -277,9 +450,20 @@
         "Photoshop, Illustrator ve Adobe Express ile derin entegrasyonu sayesinde Firefly, yaratıcı iş akışlarının doğal bir parçası hâline gelir. Generative Fill özelliğiyle Photoshop'ta seçili bir alanı metinle doldurabilir, Generative Expand ile görüntüyü genişletebilirsiniz.",
         "Metin Efektleri özelliği, harflerin üzerine farklı doku ve materyaller uygulayarak çarpıcı tipografi tasarımları oluşturmanızı sağlar. Türkçe arayüzü ile Adobe ekosistemi kullanıcıları için en uyumlu AI görsel aracıdır. Ücretsiz 25 krediyle başlayabilirsiniz."
       ],
-      "ozellikler": ["Telif hakkı güvenli görseller", "Photoshop Generative Fill", "Metin efektleri", "Türkçe tam arayüz", "Vektör görsel üretimi", "Adobe Express entegrasyonu"],
+      "ozellikler": [
+        "Telif hakkı güvenli görseller",
+        "Photoshop Generative Fill",
+        "Metin efektleri",
+        "Türkçe tam arayüz",
+        "Vektör görsel üretimi",
+        "Adobe Express entegrasyonu"
+      ],
       "fiyatDetay": "Ücretsiz: 25 generative kredi/ay | Firefly Premium: $4.99/ay – 100 kredi | Creative Cloud dahil",
-      "alternatifler": ["canva-ai", "dalle", "midjourney"],
+      "alternatifler": [
+        "canva-ai",
+        "dalle",
+        "midjourney"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://firefly.adobe.com",
@@ -297,9 +481,20 @@
         "Motion özelliğiyle statik görselleri kısa animasyonlara dönüştürebilir, 3D Texture Generation ile oyun varlıkları için doku haritaları üretebilirsiniz. Canvas editörü, görsel düzenleme ve öğe ekleme işlemlerini Photoshop benzeri bir arayüzde sunar.",
         "Günlük 150 ücretsiz token ile oldukça cömert bir ücretsiz plan sunan Leonardo AI, oyun stüdyoları, NFT sanatçıları ve illüstratörler tarafından yaygın biçimde kullanılmaktadır. API entegrasyonu sayesinde kendi uygulamalarınıza da kolayca dahil edebilirsiniz."
       ],
-      "ozellikler": ["Günlük 150 ücretsiz token", "Özel model eğitimi", "Motion (animasyon) özelliği", "3D doku üretimi", "Canvas editörü", "API erişimi"],
+      "ozellikler": [
+        "Günlük 150 ücretsiz token",
+        "Özel model eğitimi",
+        "Motion (animasyon) özelliği",
+        "3D doku üretimi",
+        "Canvas editörü",
+        "API erişimi"
+      ],
       "fiyatDetay": "Ücretsiz: 150 token/gün | Apprentice: $10/ay – 8.500 token | Artisan: $24/ay – 25.000 token | Maestro: $48/ay",
-      "alternatifler": ["midjourney", "dalle", "adobe-firefly"],
+      "alternatifler": [
+        "midjourney",
+        "dalle",
+        "adobe-firefly"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://leonardo.ai",
@@ -317,9 +512,20 @@
         "Ideogram 2.0 modeliyle gerçekçi fotoğraf, sanat ve illüstrasyon modlarında yüksek kaliteli çıktılar sunan platform, Magic Prompt özelliğiyle kısa komutlarınızı otomatik olarak zenginleştirir. Renk paleti kontrolü ve görsel düzenleme araçları da mevcuttur.",
         "Ücretsiz planda günlük 10 yavaş üretim hakkı sunan Ideogram, grafik tasarımcılar, sosyal medya yöneticileri ve içerik üreticileri için vazgeçilmez bir araç hâline gelmiştir. Türkçe metin içeren görseller üretmek için de başarılı sonuçlar vermektedir."
       ],
-      "ozellikler": ["Görsel içi Türkçe metin", "Afiş & logo tasarımı", "Magic Prompt optimizasyonu", "Renk paleti kontrolü", "Fotoğraf/Sanat/İllüstrasyon modları", "Ücretsiz günlük üretim"],
+      "ozellikler": [
+        "Görsel içi Türkçe metin",
+        "Afiş & logo tasarımı",
+        "Magic Prompt optimizasyonu",
+        "Renk paleti kontrolü",
+        "Fotoğraf/Sanat/İllüstrasyon modları",
+        "Ücretsiz günlük üretim"
+      ],
       "fiyatDetay": "Ücretsiz: 10 yavaş üretim/gün | Basic: $8/ay – 400 öncelikli üretim | Plus: $20/ay – 1.000 üretim",
-      "alternatifler": ["canva-ai", "adobe-firefly", "dalle"],
+      "alternatifler": [
+        "canva-ai",
+        "adobe-firefly",
+        "dalle"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://ideogram.ai",
@@ -337,9 +543,20 @@
         "Görsel kalitesi açısından DALL·E 3 ile aynı modeli kullanan Bing Image Creator, ücretli alternatiflere kıyasla beklenmedik düzeyde yüksek kalite sunar. Microsoft Edge tarayıcısının kenar çubuğundan da erişilebilir olan araç, günlük kullanım için yeterli hız ve kota sağlar.",
         "Türkçe komutları anlayan ve işleyen araç, günlük yaşam, eğitim, sosyal medya içeriği ve kişisel projeler için ekonomik bir AI görsel çözümü arayanlar için en iyi ücretsiz alternatiflerden biridir. Microsoft Designer ile entegre kullanıldığında sosyal medya şablonlarına da doğrudan görseller ekleyebilirsiniz."
       ],
-      "ozellikler": ["Tamamen ücretsiz", "DALL·E 3 kalitesi", "Microsoft hesabı yeterli", "Türkçe komut desteği", "Edge entegrasyonu", "Microsoft Designer bağlantısı"],
+      "ozellikler": [
+        "Tamamen ücretsiz",
+        "DALL·E 3 kalitesi",
+        "Microsoft hesabı yeterli",
+        "Türkçe komut desteği",
+        "Edge entegrasyonu",
+        "Microsoft Designer bağlantısı"
+      ],
       "fiyatDetay": "Tamamen Ücretsiz — Microsoft hesabı ile sınırsız erişim (hız limiti uygulanabilir)",
-      "alternatifler": ["dalle", "canva-ai", "adobe-firefly"],
+      "alternatifler": [
+        "dalle",
+        "canva-ai",
+        "adobe-firefly"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://www.bing.com/images/create",
@@ -357,9 +574,20 @@
         "DreamStudio üzerinden bulut tabanlı olarak kullanılabilen model, aynı zamanda kendi bilgisayarınıza kurarak tamamen ücretsiz ve sınırsız biçimde de çalıştırılabilir. AUTOMATIC1111 ve ComfyUI gibi arayüzler, güçlü özelleştirme imkânları sunar. ControlNet ile poz ve kompozisyon kontrolü, inpainting ile seçili alan düzenleme mümkündür.",
         "Teknik kullanıcılar ve geliştiriciler için açık kaynak yapısı büyük avantaj sağlar; modeli fine-tune edebilir, kendi veri setlerinizle özelleştirebilirsiniz. Yaratıcı özgürlük açısından en esnek AI görsel platformlarından biridir."
       ],
-      "ozellikler": ["Açık kaynak model", "Yerel kurulum imkânı", "ControlNet poz kontrolü", "Binlerce özel model", "Sınırsız ücretsiz kullanım", "İnpainting & outpainting"],
+      "ozellikler": [
+        "Açık kaynak model",
+        "Yerel kurulum imkânı",
+        "ControlNet poz kontrolü",
+        "Binlerce özel model",
+        "Sınırsız ücretsiz kullanım",
+        "İnpainting & outpainting"
+      ],
       "fiyatDetay": "Açık kaynak: Ücretsiz (kendi GPU'nuzda) | DreamStudio: Kredi tabanlı, ~$0.01/görsel",
-      "alternatifler": ["midjourney", "leonardo-ai", "dalle"],
+      "alternatifler": [
+        "midjourney",
+        "leonardo-ai",
+        "dalle"
+      ],
       "affiliateUrl": null,
       "kategori": "gorsel",
       "url": "https://dreamstudio.ai",
@@ -377,9 +605,20 @@
         "Copilot Chat özelliği, kod tabanınızdaki hataları açıklamasını isteyebileceğiniz, refactoring önerileri alabileceğiniz ve daha iyi algoritma seçenekleri tartışabileceğiniz bir sohbet arayüzü sunar. Copilot Workspace ise doğal dil açıklamasından tam geliştirme planı ve kod değişiklikleri oluşturabilir.",
         "2024 itibarıyla bireysel geliştiriciler için ücretsiz plan sunan GitHub Copilot, aylık 2.000 kod tamamlaması ve 50 sohbet mesajı ile başlamaktadır. Kurumsal abonelikler, kurum içi kod koruması ve güvenlik açığı filtreleme özellikleri ekler."
       ],
-      "ozellikler": ["Gerçek zamanlı kod tamamlama", "Copilot Chat (sohbet)", "VS Code & JetBrains", "Hata açıklama & düzeltme", "Test yazımı", "Çoklu dil desteği (Python, JS, TS, Go...)"],
+      "ozellikler": [
+        "Gerçek zamanlı kod tamamlama",
+        "Copilot Chat (sohbet)",
+        "VS Code & JetBrains",
+        "Hata açıklama & düzeltme",
+        "Test yazımı",
+        "Çoklu dil desteği (Python, JS, TS, Go...)"
+      ],
       "fiyatDetay": "Ücretsiz: 2.000 tamamlama, 50 chat/ay | Pro: $10/ay – Sınırsız | Business: $19/kullanıcı/ay | Enterprise: $39",
-      "alternatifler": ["cursor", "windsurf", "replit-ai"],
+      "alternatifler": [
+        "cursor",
+        "windsurf",
+        "replit-ai"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://github.com/features/copilot",
@@ -397,9 +636,20 @@
         "Cursor'ın en güçlü özelliği olan @codebase komutu, tüm proje dosyalarını anlayan bir bağlamsal AI sunar; 'Bu API endpointindeki bug neden oluyor?' veya 'Bütün TypeScript hatalarını düzelt' gibi komutlar proje genelinde çalışır. Claude 3.5 Sonnet ve GPT-4o dahil birden fazla model arasında seçim yapılabilir.",
         "VS Code eklentileri ve ayarlarıyla tam uyumlu olan Cursor, mevcut geliştirme ortamınızdan geçiş yaparken sıfırdan öğrenme gerektirmez. Yazılım geliştirme verimliliğini 2-3 kat artırdığı bildirilen Cursor, 2024'ün en hızlı büyüyen geliştirici aracı hâline gelmiştir."
       ],
-      "ozellikler": ["@codebase proje analizi", "Composer çok dosya düzenleme", "Claude & GPT-4o desteği", "VS Code uyumluluğu", "Otomatik hata düzeltme", "Doğal dil → Kod"],
+      "ozellikler": [
+        "@codebase proje analizi",
+        "Composer çok dosya düzenleme",
+        "Claude & GPT-4o desteği",
+        "VS Code uyumluluğu",
+        "Otomatik hata düzeltme",
+        "Doğal dil → Kod"
+      ],
       "fiyatDetay": "Ücretsiz: 2 hafta Pro denemesi sonrası sınırlı | Pro: $20/ay – Sınırsız AI, hızlı istekler | Business: $40/kullanıcı/ay",
-      "alternatifler": ["github-copilot", "windsurf", "bolt"],
+      "alternatifler": [
+        "github-copilot",
+        "windsurf",
+        "bolt"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://www.cursor.com",
@@ -417,9 +667,20 @@
         "shadcn/ui bileşen kütüphanesiyle tam uyumlu olan v0, üretilen kodları Vercel'e tek tıkla dağıtma imkânı da sunar. Figma tasarımlarınızı yükleyip koda dönüştürebilir, mevcut bileşenleri iteratif olarak iyileştirebilirsiniz.",
         "Frontend geliştirici olmayanlar için UI prototiplemeyi son derece erişilebilir kılan v0, aynı zamanda deneyimli geliştiricilerin rutin bileşen oluşturma süreçlerini hızlandırması için de kullanılmaktadır. Üretilen kod tamamen özelleştirilebilir ve production-ready niteliktedir."
       ],
-      "ozellikler": ["React + Tailwind kod üretimi", "shadcn/ui entegrasyonu", "Vercel tek tık dağıtım", "Figma tasarım → Kod", "İteratif iyileştirme", "Production-ready kod"],
+      "ozellikler": [
+        "React + Tailwind kod üretimi",
+        "shadcn/ui entegrasyonu",
+        "Vercel tek tık dağıtım",
+        "Figma tasarım → Kod",
+        "İteratif iyileştirme",
+        "Production-ready kod"
+      ],
       "fiyatDetay": "Ücretsiz: 200 kredi/gün | Premium: $20/ay – Sınırsız özel projeler | Team: $30/kullanıcı/ay",
-      "alternatifler": ["bolt", "cursor", "github-copilot"],
+      "alternatifler": [
+        "bolt",
+        "cursor",
+        "github-copilot"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://v0.dev",
@@ -437,9 +698,20 @@
         "Claude 3.5 Sonnet gibi güçlü modeller kullanan Bolt, frontend, backend ve veritabanı entegrasyonunu birlikte yönetebilir. WebContainers teknolojisi sayesinde Node.js, npm paketleri ve terminal komutları doğrudan tarayıcıda çalışır; gerçek bir geliştirme ortamı deneyimi sunar.",
         "Netlify ile entegre dağıtım seçeneği, birkaç dakika içinde canlı URL'ye sahip bir uygulama oluşturmanızı sağlar. Teknik bilgisi sınırlı girişimciler ve MVP geliştirmek isteyen ekipler için piyasaya sürüş süresini dramatik biçimde kısaltan Bolt, 2024'ün en çok konuşulan geliştirici araçlarından biri olmuştur."
       ],
-      "ozellikler": ["Tarayıcıda full-stack dev", "Kurulum gerektirmez", "Claude 3.5 Sonnet", "WebContainers teknolojisi", "Netlify ile dağıtım", "Gerçek NPM paketi desteği"],
+      "ozellikler": [
+        "Tarayıcıda full-stack dev",
+        "Kurulum gerektirmez",
+        "Claude 3.5 Sonnet",
+        "WebContainers teknolojisi",
+        "Netlify ile dağıtım",
+        "Gerçek NPM paketi desteği"
+      ],
       "fiyatDetay": "Ücretsiz: Günlük sınırlı token | Pro: $20/ay – 10M token/ay | Team: $30/kullanıcı/ay",
-      "alternatifler": ["v0", "cursor", "replit-ai"],
+      "alternatifler": [
+        "v0",
+        "cursor",
+        "replit-ai"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://bolt.new",
@@ -457,9 +729,20 @@
         "Cursor ile doğrudan rekabet eden Windsurf, bazı karşılaştırmalarda daha hızlı ve daha az kesintili bir geliştirme akışı sunduğuyla öne çıkar. Çok dosyalı düzenleme, terminal komutlarını anlama ve browser önizleme özellikleri mevcuttur.",
         "VS Code'dan geçişi kolaylaştıran tam uyumluluk, geniş eklenti ekosistemi desteği ve rekabetçi fiyatlandırma, Windsurf'ü özellikle maliyet bilincine sahip profesyonel geliştiriciler için cazip kılmaktadır. Ücretsiz planlı deneyimini sürdürmektedir."
       ],
-      "ozellikler": ["Cascade AI ajanı", "Çok dosyalı düzenleme", "VS Code uyumluluğu", "Terminal anlama", "Browser önizleme", "Codeium otomatik tamamlama"],
+      "ozellikler": [
+        "Cascade AI ajanı",
+        "Çok dosyalı düzenleme",
+        "VS Code uyumluluğu",
+        "Terminal anlama",
+        "Browser önizleme",
+        "Codeium otomatik tamamlama"
+      ],
       "fiyatDetay": "Ücretsiz: Temel AI özellikler | Pro: $15/ay – Gelişmiş Cascade, hızlı yanıt | Teams: $30/kullanıcı/ay",
-      "alternatifler": ["cursor", "github-copilot", "bolt"],
+      "alternatifler": [
+        "cursor",
+        "github-copilot",
+        "bolt"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://codeium.com/windsurf",
@@ -477,9 +760,20 @@
         "Ghostwriter özelliği gerçek zamanlı kod tamamlama ve açıklama sunarken, AI sohbet arayüzü hata ayıklama, kod açıklama ve algoritma önerileri için kullanılabilir. Agent özelliği ise sıfırdan proje oluşturma ve özerk görev tamamlama imkânı verir.",
         "Eğitim kurumlarında yaygın biçimde kullanılan Replit, programlamayı öğrenmek isteyen yeni başlayanlar için özellikle uygundur. Ücretsiz planıyla başlayabilir, Core aboneliğiyle daha fazla işlem gücü ve AI özelliğine erişebilirsiniz."
       ],
-      "ozellikler": ["50+ programlama dili", "Tarayıcıda geliştirme", "Ghostwriter otomatik tamamlama", "AI Agent özelliği", "Anlık dağıtım (hosting)", "Eğitim araçları"],
+      "ozellikler": [
+        "50+ programlama dili",
+        "Tarayıcıda geliştirme",
+        "Ghostwriter otomatik tamamlama",
+        "AI Agent özelliği",
+        "Anlık dağıtım (hosting)",
+        "Eğitim araçları"
+      ],
       "fiyatDetay": "Ücretsiz: Temel Replit + sınırlı AI | Core: $20/ay – Gelişmiş AI, daha fazla güç | Teams Edu: $40/ay",
-      "alternatifler": ["bolt", "github-copilot", "cursor"],
+      "alternatifler": [
+        "bolt",
+        "github-copilot",
+        "cursor"
+      ],
       "affiliateUrl": null,
       "kategori": "kod",
       "url": "https://replit.com",
@@ -497,9 +791,20 @@
         "GPT-4, Claude ve kendi Perplexity modellerini kullanan platform, gerçek zamanlı web araması, akademik makale arama (Scholar modu) ve YouTube video analizi gibi özellikler sunar. Günde milyonlarca arama gerçekleştirilen platform, araştırmacılar arasında Google'a güçlü bir alternatif olarak benimsenmiştir.",
         "Spaces özelliğiyle araştırma projelerinizi organize edebilir, koleksiyon oluşturabilir ve ekip üyeleriyle paylaşabilirsiniz. Türkçe sorgular desteklense de arayüz İngilizce olarak sunulmaktadır. Pro aboneliği günlük 300'den fazla gelişmiş arama hakkı ve dosya yükleme özelliği sağlar."
       ],
-      "ozellikler": ["Gerçek zamanlı web araması", "Kaynaklı yanıtlar", "Akademik makale arama", "Spaces araştırma koleksiyonu", "Görsel arama", "YouTube analizi"],
+      "ozellikler": [
+        "Gerçek zamanlı web araması",
+        "Kaynaklı yanıtlar",
+        "Akademik makale arama",
+        "Spaces araştırma koleksiyonu",
+        "Görsel arama",
+        "YouTube analizi"
+      ],
       "fiyatDetay": "Ücretsiz: 5 Pro arama/gün, standart arama sınırsız | Pro: $20/ay – 300+ Pro arama, dosya yükleme",
-      "alternatifler": ["chatgpt", "gemini", "notebooklm"],
+      "alternatifler": [
+        "chatgpt",
+        "gemini",
+        "notebooklm"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://www.perplexity.ai",
@@ -517,9 +822,20 @@
         "Audio Overview özelliği, yüklediğiniz tüm materyalleri dinleyebileceğiniz gerçekçi podcast'lere dönüştürür; sanki iki kişi konuyu tartışıyormuş gibi 10-15 dakikalık ses içerikleri üretir. Bu özellik, uzun akademik makaleleri veya raporları özümsemek için oldukça pratik bir yöntem sunar.",
         "Tamamen ücretsiz olan NotebookLM, üniversite öğrencileri, akademisyenler, araştırmacılar ve uzun form içerik tüketicileri için ideal bir araçtır. Kaynakların dışına çıkmayan yanıt yapısı sayesinde halüsinasyon riski diğer AI araçlarına kıyasla çok daha düşüktür."
       ],
-      "ozellikler": ["Belge bazlı AI yanıtlar", "Audio Overview (podcast)", "Kaynak alıntılama", "Halüsinasyon önleme", "50 kaynak/defter", "Google Drive entegrasyonu"],
+      "ozellikler": [
+        "Belge bazlı AI yanıtlar",
+        "Audio Overview (podcast)",
+        "Kaynak alıntılama",
+        "Halüsinasyon önleme",
+        "50 kaynak/defter",
+        "Google Drive entegrasyonu"
+      ],
       "fiyatDetay": "Tamamen Ücretsiz — Google hesabıyla erişilebilir, hiçbir ödeme gerektirmez",
-      "alternatifler": ["perplexity", "chatgpt", "consensus"],
+      "alternatifler": [
+        "perplexity",
+        "chatgpt",
+        "consensus"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://notebooklm.google.com",
@@ -537,9 +853,20 @@
         "Matematik, fen bilimleri, tarih, bilgisayar bilimleri ve hazırlık sınavları dahil Khan Academy'nin tüm müfredatıyla entegre çalışan Khanmigo, öğrencinin öğrenme sürecini takip eder ve bireysel zayıf noktalarına odaklanır. Öğretmenler için sınıf yönetimi araçları da mevcuttur.",
         "Ebeveynler ve öğretmenler Khanmigo'nun öğrenci konuşmalarını görebilir; bu şeffaflık, güvenli ve eğitim odaklı bir AI deneyimi sağlar. Türkçe içerik desteği sınırlı olsa da matematik gibi evrensel konularda Türkçe sorularla da çalışmaktadır."
       ],
-      "ozellikler": ["Sokrates öğretim yöntemi", "Khan Academy müfredat entegrasyonu", "Öğrenci ilerleme takibi", "Öğretmen kontrol paneli", "Cevap vermez – Düşündürür", "K-12 kapsamlı konu desteği"],
+      "ozellikler": [
+        "Sokrates öğretim yöntemi",
+        "Khan Academy müfredat entegrasyonu",
+        "Öğrenci ilerleme takibi",
+        "Öğretmen kontrol paneli",
+        "Cevap vermez – Düşündürür",
+        "K-12 kapsamlı konu desteği"
+      ],
       "fiyatDetay": "Ücretsiz — Khan Academy hesabıyla tüm özellikler erişilebilir",
-      "alternatifler": ["notebooklm", "wolfram", "perplexity"],
+      "alternatifler": [
+        "notebooklm",
+        "wolfram",
+        "perplexity"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://www.khanacademy.org/khan-labs",
@@ -557,9 +884,20 @@
         "Consensus Meter özelliği, bir konu hakkındaki bilimsel uzlaşının hangi yönde olduğunu yüzde olarak gösterir; böylece çelişkili çalışmalar arasında genel eğilimi kolayca kavrayabilirsiniz. Makalelerin özetleri ve sonuçları AI tarafından çıkarılır, kaynaklara doğrudan bağlantı verilir.",
         "Araştırmacılar, akademisyenler, sağlık profesyonelleri ve kanıta dayalı kararlar almak isteyen bireyler için güçlü bir araçtır. Ücretsiz planda aylık sınırlı arama hakkı sunarken Premium plan sınırsız erişim ve GPT-4 destekli gelişmiş özetler içerir."
       ],
-      "ozellikler": ["200M+ akademik makale", "Consensus Meter uzlaşı ölçümü", "AI makale özetleme", "Kaynak doğrulama", "Filtreli akademik arama", "Alıntı verme desteği"],
+      "ozellikler": [
+        "200M+ akademik makale",
+        "Consensus Meter uzlaşı ölçümü",
+        "AI makale özetleme",
+        "Kaynak doğrulama",
+        "Filtreli akademik arama",
+        "Alıntı verme desteği"
+      ],
       "fiyatDetay": "Ücretsiz: 20 arama/ay | Premium: $8.99/ay – Sınırsız arama, GPT-4 özetler, gelişmiş filtreler",
-      "alternatifler": ["perplexity", "notebooklm", "wolfram"],
+      "alternatifler": [
+        "perplexity",
+        "notebooklm",
+        "wolfram"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://consensus.app",
@@ -577,9 +915,20 @@
         "40'tan fazla dil kursuna sahip Duolingo, Türkçe dilini hem öğretilebilecek hem de öğrenilebilecek diller arasında sunmaktadır. AI Karakter özelliğiyle Madame Hays ve Oscar gibi kişiliklerle sohbet ederek öğrendiğiniz dili gerçek bağlamlarda kullanabilirsiniz.",
         "Oyunlaştırılmış sistemi, seri takibi (streak) ve mücadele modu sayesinde motivasyonu yüksek tutan Duolingo, özellikle başlangıç ve orta düzey dil öğrenicileri için idealdir. Super Duolingo planı daha uygun fiyatla reklamsız deneyim sunarken Max plan AI özelliklerini ekler."
       ],
-      "ozellikler": ["Explain My Answer özelliği", "AI Roleplay sohbet", "Türkçe dil paketi", "40+ dil kursu", "Streak (seri) sistemi", "Offline kullanım"],
+      "ozellikler": [
+        "Explain My Answer özelliği",
+        "AI Roleplay sohbet",
+        "Türkçe dil paketi",
+        "40+ dil kursu",
+        "Streak (seri) sistemi",
+        "Offline kullanım"
+      ],
       "fiyatDetay": "Ücretsiz: Reklamsız temel | Super: $6.99/ay – Reklamsız, sınırsız can | Max: $13.99/ay – AI özellikler dahil",
-      "alternatifler": ["khanmigo", "notebooklm", "perplexity"],
+      "alternatifler": [
+        "khanmigo",
+        "notebooklm",
+        "perplexity"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://www.duolingo.com",
@@ -597,9 +946,20 @@
         "Show Steps özelliği, her hesaplamanın adım adım çözüm sürecini göstererek öğrencilerin konuyu kavramasına yardımcı olur. ChatGPT Plugins ve Wolfram Language API aracılığıyla diğer uygulamalara da entegre edilebilen platform, bilimsel doğruluk açısından piyasanın en güvenilir araçlarından biridir.",
         "Üniversite öğrencileri, mühendisler, bilim insanları ve finans profesyonelleri tarafından günlük işlerde kullanılan Wolfram Alpha, özellikle STEM eğitiminde vazgeçilmez bir kaynak hâline gelmiştir. Türkçe komutlar sınırlı düzeyde çalışmaktadır."
       ],
-      "ozellikler": ["Adım adım çözümler", "Matematik & kalkülüs", "Fizik & kimya hesapları", "İstatistik & veri analizi", "Finans & ekonomi", "API entegrasyonu"],
+      "ozellikler": [
+        "Adım adım çözümler",
+        "Matematik & kalkülüs",
+        "Fizik & kimya hesapları",
+        "İstatistik & veri analizi",
+        "Finans & ekonomi",
+        "API entegrasyonu"
+      ],
       "fiyatDetay": "Ücretsiz: Temel sorgular | Pro: $7.25/ay – Adım adım çözümler, gelişmiş hesaplama, API",
-      "alternatifler": ["perplexity", "notebooklm", "chatgpt"],
+      "alternatifler": [
+        "perplexity",
+        "notebooklm",
+        "chatgpt"
+      ],
       "affiliateUrl": null,
       "kategori": "egitim",
       "url": "https://www.wolframalpha.com",
@@ -617,9 +977,20 @@
         "1.000'den fazla hazır ses ve 29 dil desteğiyle içerik üreticileri, yayıncılar, oyun geliştiricileri ve e-öğrenme platformları tarafından yaygın biçimde kullanılmaktadır. Türkçe ses sentezi kalitesi son derece yüksek olup doğal Türkçe seslendirme üretebilmektedir.",
         "Projects özelliği, uzun form içerikleri (kitap, makale, senaryo) bölümlere ayırarak kolayca seslendirme yapmanızı sağlar. Dubbing Studio ile mevcut videolarınızı farklı dillere lip-sync uyumlu biçimde çevirebilirsiniz. Ücretsiz planda aylık 10.000 karakter üretim hakkı mevcuttur."
       ],
-      "ozellikler": ["3 saniyelik ses klonlama", "29 dil desteği", "Türkçe seslendirme", "Dubbing Studio", "1.000+ hazır ses", "API erişimi"],
+      "ozellikler": [
+        "3 saniyelik ses klonlama",
+        "29 dil desteği",
+        "Türkçe seslendirme",
+        "Dubbing Studio",
+        "1.000+ hazır ses",
+        "API erişimi"
+      ],
       "fiyatDetay": "Ücretsiz: 10.000 karakter/ay | Starter: $5/ay – 30.000 karakter | Creator: $22/ay – 100.000 karakter | Pro: $99/ay",
-      "alternatifler": ["murf", "suno", "adobe-podcast"],
+      "alternatifler": [
+        "murf",
+        "suno",
+        "adobe-podcast"
+      ],
       "affiliateUrl": "https://elevenlabs.io/affiliates",
       "kategori": "ses",
       "url": "https://elevenlabs.io",
@@ -637,9 +1008,20 @@
         "V4 modeliyle birlikte karakter tutarlılığı ve ses kalitesi önemli ölçüde iyileşen Suno, pop, rock, hip-hop, klasik, Türk halk müziği gibi onlarca müzik türünü desteklemektedir. Türkçe sözlü şarkı üretimi mümkün olmakla birlikte kalite değişkenlik göstermektedir.",
         "Üretilen müziklerin Suno Plus ve Pro planlarında ticari kullanım hakkı bulunmaktadır. Müzisyenler, içerik üreticileri, oyun geliştiriciler ve film yapımcıları tarafından arkaplan müziği ve jingle üretimi amacıyla kullanılmaktadır. Ücretsiz planda günlük 10 şarkı üretim hakkı sunulmaktadır."
       ],
-      "ozellikler": ["Sözlü şarkı üretimi", "40+ müzik türü", "Türkçe sözler", "2-4 dakika uzunluk", "Ticari kullanım hakkı (Plus+)", "Özel sözlerle üretim"],
+      "ozellikler": [
+        "Sözlü şarkı üretimi",
+        "40+ müzik türü",
+        "Türkçe sözler",
+        "2-4 dakika uzunluk",
+        "Ticari kullanım hakkı (Plus+)",
+        "Özel sözlerle üretim"
+      ],
       "fiyatDetay": "Ücretsiz: 50 kredi/gün (10 şarkı) | Pro: $8/ay – 2.500 kredi, ticari hak | Premier: $24/ay – 10.000 kredi",
-      "alternatifler": ["udio", "elevenlabs", "murf"],
+      "alternatifler": [
+        "udio",
+        "elevenlabs",
+        "murf"
+      ],
       "affiliateUrl": null,
       "kategori": "ses",
       "url": "https://suno.com",
@@ -657,9 +1039,20 @@
         "Geniş bir stil ve tür yelpazesini destekleyen Udio, sözlü parçalar üretebilir veya yalnızca enstrümantal müzik oluşturabilir. Parçaları uzatma, yeniden üretme ve düzenleme araçları ile üretim sonrası özelleştirme imkânı sunar.",
         "Ücretsiz planda aylık 400 kredi (yaklaşık 80 parça) sunan Udio, Suno'ya güçlü bir rakip olarak konumlanmaktadır. Reklamcılar, içerik üreticileri ve bağımsız müzisyenler için telif hakkı sorunsuz müzik üretme imkânı sağlar."
       ],
-      "ozellikler": ["Stüdyo kalitesi ses", "Enstrümantal & vokalli", "Parça uzatma özelliği", "Geniş tür desteği", "Ücretsiz 400 kredi/ay", "Telif hakkı imkânı"],
+      "ozellikler": [
+        "Stüdyo kalitesi ses",
+        "Enstrümantal & vokalli",
+        "Parça uzatma özelliği",
+        "Geniş tür desteği",
+        "Ücretsiz 400 kredi/ay",
+        "Telif hakkı imkânı"
+      ],
       "fiyatDetay": "Ücretsiz: 400 kredi/ay | Standard: $10/ay – 1.200 kredi | Pro: $30/ay – 4.800 kredi",
-      "alternatifler": ["suno", "elevenlabs", "murf"],
+      "alternatifler": [
+        "suno",
+        "elevenlabs",
+        "murf"
+      ],
       "affiliateUrl": null,
       "kategori": "ses",
       "url": "https://www.udio.com",
@@ -677,9 +1070,20 @@
         "Murf Studio arayüzü, metin yazarken aynı anda seslendirmeyi önizleme, konuşma hızını ve tonunu ayarlama ve arka plan müziği ekleme gibi gelişmiş düzenleme özellikleri sunar. Sesler gerçek insanlar gibi okuduğu için yapay ses kalıplarından büyük ölçüde arınmıştır.",
         "API entegrasyonu sayesinde kendi uygulamalarınıza seslendirme özelliği ekleyebilirsiniz. Türkçe ses sentezi sunan Murf, özellikle Türkçe içerik üreticileri için değerlidir. Ücretsiz planda su izi içeren seslendirme indirme imkânı mevcuttur."
       ],
-      "ozellikler": ["130+ AI sesi", "120+ dil desteği", "Türkçe seslendirme", "Studio düzenleme arayüzü", "Arka plan müziği", "API erişimi"],
+      "ozellikler": [
+        "130+ AI sesi",
+        "120+ dil desteği",
+        "Türkçe seslendirme",
+        "Studio düzenleme arayüzü",
+        "Arka plan müziği",
+        "API erişimi"
+      ],
       "fiyatDetay": "Ücretsiz: 10 dakika/ay (filigranla) | Basic: $19/ay – 24 saat/ay, 60 ses | Pro: $26/ay – 48 saat, tüm sesler",
-      "alternatifler": ["elevenlabs", "adobe-podcast", "suno"],
+      "alternatifler": [
+        "elevenlabs",
+        "adobe-podcast",
+        "suno"
+      ],
       "affiliateUrl": null,
       "kategori": "ses",
       "url": "https://murf.ai",
@@ -697,9 +1101,20 @@
         "Özellikle podcast yayıncıları, uzaktan çalışan profesyoneller ve YouTube içerik üreticileri tarafından yaygın kullanılan araç, herhangi bir teknik bilgi gerektirmemektedir. Dosyayı sürükleyip bırakın, yapay zeka geri kalanını halleder.",
         "Mic Check özelliği kayıt öncesi ses kalitesini test etmenizi sağlarken Studio özelliği çok izli ses düzenleme imkânı sunar. Tamamen ücretsiz olan Enhance Speech, Adobe hesabıyla anında kullanılabilir. Türkçe ses dosyalarında da mükemmel sonuçlar vermektedir."
       ],
-      "ozellikler": ["Gürültü temizleme (ücretsiz)", "Stüdyo kalitesi yükseltme", "Türkçe ses dosyası desteği", "Sürükle-bırak arayüzü", "Mic Check testi", "Çok izli Studio düzenleyici"],
+      "ozellikler": [
+        "Gürültü temizleme (ücretsiz)",
+        "Stüdyo kalitesi yükseltme",
+        "Türkçe ses dosyası desteği",
+        "Sürükle-bırak arayüzü",
+        "Mic Check testi",
+        "Çok izli Studio düzenleyici"
+      ],
       "fiyatDetay": "Enhance Speech: Tamamen Ücretsiz | Adobe Podcast Studio: Creative Cloud aboneliği ile",
-      "alternatifler": ["elevenlabs", "murf", "suno"],
+      "alternatifler": [
+        "elevenlabs",
+        "murf",
+        "suno"
+      ],
       "affiliateUrl": null,
       "kategori": "ses",
       "url": "https://podcast.adobe.com",
@@ -717,9 +1132,20 @@
         "Video Inpainting (videodaki nesneleri kaldırma), Green Screen, Motion Brush (belirli nesneleri hareket ettirme) ve Expand özelliği gibi gelişmiş düzenleme araçları, Runway'i yalnızca bir video üretici değil, kapsamlı bir AI video stüdyosu hâline getirir.",
         "Hollywood yapım şirketleri ve bağımsız yaratıcılar tarafından kullanılan Runway, özellikle konsept videoları, müzik klibi görsel efektleri ve kısa film prodüksiyonlarında güçlü sonuçlar sunar. Ücretsiz planda aylık 125 kredi ile başlayabilirsiniz."
       ],
-      "ozellikler": ["Gen-3 Alpha video modeli", "Video Inpainting", "Motion Brush", "Green Screen AI", "Metin & görsel → Video", "Ücretsiz 125 kredi/ay"],
+      "ozellikler": [
+        "Gen-3 Alpha video modeli",
+        "Video Inpainting",
+        "Motion Brush",
+        "Green Screen AI",
+        "Metin & görsel → Video",
+        "Ücretsiz 125 kredi/ay"
+      ],
       "fiyatDetay": "Ücretsiz: 125 kredi/ay | Standard: $15/ay – 625 kredi | Pro: $35/ay – 2.250 kredi | Unlimited: $95/ay",
-      "alternatifler": ["sora", "pika", "kling"],
+      "alternatifler": [
+        "sora",
+        "pika",
+        "kling"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://runwayml.com",
@@ -737,9 +1163,20 @@
         "Dream özelliğiyle görüntüleri farklı sanatsal stillere dönüştürebilir, AI Video oluşturucuyla metin açıklamasından kısa klipler üretebilirsiniz. Script to Video fonksiyonu, yazılı senaryoları otomatik olarak video formatına dönüştürür.",
         "Türkçe arayüzü, kullanım kolaylığı ve ücretsiz özellik zenginliği sayesinde CapCut AI, Türk içerik üreticileri arasında en yaygın kullanılan video düzenleme aracı hâline gelmiştir. Hem mobil uygulama hem de web sürümü mevcuttur."
       ],
-      "ozellikler": ["Otomatik Türkçe altyazı", "Türkçe tam arayüz", "Arka plan kaldırma", "Script to Video", "AI görsel dönüştürme", "Mobil & web sürüm"],
+      "ozellikler": [
+        "Otomatik Türkçe altyazı",
+        "Türkçe tam arayüz",
+        "Arka plan kaldırma",
+        "Script to Video",
+        "AI görsel dönüştürme",
+        "Mobil & web sürüm"
+      ],
       "fiyatDetay": "Ücretsiz: Temel AI araçlar | Pro: $7.99/ay – Sınırsız dışa aktarma, 4K, CapCut Cloud",
-      "alternatifler": ["runway", "pika", "heygen"],
+      "alternatifler": [
+        "runway",
+        "pika",
+        "heygen"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://www.capcut.com",
@@ -757,9 +1194,20 @@
         "Pikaffects özelliği videolara erimek, patlamak veya ıslanmak gibi sinematik efektler eklerken, Scene özelliği farklı klipleri tutarlı bir hikâye akışında birleştirmenizi sağlar. Mevcut video veya fotoğraflarınızı yükleyerek bunları animasyona dönüştürebilirsiniz.",
         "Kullanıcı dostu arayüzü ve Discord topluluğu ile Pika, AI video üretimine yeni başlayanlar için erişilebilir bir başlangıç noktası oluşturur. Ücretsiz planda aylık sınırlı üretim hakkı sunan platform, Standard planında ticari kullanım hakkı içermektedir."
       ],
-      "ozellikler": ["Metin & görsel → Video", "Pikaffects sinema efektleri", "Scene çok klipli hikâye", "Pika 2.1 modeli", "Fotoğraf animasyonu", "Discord topluluğu"],
+      "ozellikler": [
+        "Metin & görsel → Video",
+        "Pikaffects sinema efektleri",
+        "Scene çok klipli hikâye",
+        "Pika 2.1 modeli",
+        "Fotoğraf animasyonu",
+        "Discord topluluğu"
+      ],
       "fiyatDetay": "Ücretsiz: 250 kredi/ay | Standard: $8/ay – 700 kredi, ticari hak | Pro: $28/ay – 2.000 kredi | Unlimited: $78/ay",
-      "alternatifler": ["runway", "sora", "kling"],
+      "alternatifler": [
+        "runway",
+        "sora",
+        "kling"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://pika.art",
@@ -777,9 +1225,20 @@
         "Storyboard özelliğiyle birden fazla video klibini kronolojik bir hikâye çerçevesine oturtabilir, Remix ile mevcut videolarınızı yeniden üretebilirsiniz. Blend özelliği iki farklı video klibini birleştirerek özgün içerikler yaratmanıza olanak tanır.",
         "ChatGPT Plus ve Pro abonelerine açık olan Sora, sinema sektörü, reklam yapımcıları ve yaratıcı içerik üreticileri için heyecan verici olanaklar sunmaktadır. Üretim hakkı kullanılan abonelik planına göre belirlenmektedir."
       ],
-      "ozellikler": ["1080p 20 sn. video üretimi", "Fizik motoru simülasyonu", "Storyboard modu", "Remix & Blend", "ChatGPT entegrasyonu", "Kamera hareketi kontrolü"],
+      "ozellikler": [
+        "1080p 20 sn. video üretimi",
+        "Fizik motoru simülasyonu",
+        "Storyboard modu",
+        "Remix & Blend",
+        "ChatGPT entegrasyonu",
+        "Kamera hareketi kontrolü"
+      ],
       "fiyatDetay": "ChatGPT Plus: $20/ay – 50 öncelikli video/ay | ChatGPT Pro: $200/ay – Sınırsız Sora üretimi",
-      "alternatifler": ["runway", "pika", "kling"],
+      "alternatifler": [
+        "runway",
+        "pika",
+        "kling"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://sora.com",
@@ -797,9 +1256,20 @@
         "Video Translation özelliği, mevcut videolarınızı 40'tan fazla dile lip-sync uyumlu biçimde çevirerek global içerik dağıtımını kolaylaştırır. Avatar Studio'da sıfırdan profesyonel sunum ve eğitim videoları oluşturabilirsiniz.",
         "Pazarlama ekipleri, eğitim kurumları ve e-ticaret şirketleri tarafından ürün tanıtım videoları, onboarding içerikleri ve çok dilli pazarlama materyali üretimi amacıyla kullanılmaktadır. Ücretsiz 1 kredi ile deneme imkânı mevcuttur."
       ],
-      "ozellikler": ["Dijital avatar oluşturma", "Video Translation (40+ dil)", "Lip-sync teknolojisi", "Stüdyo kalitesi sunum", "Özelleştirilebilir avatar", "API entegrasyonu"],
+      "ozellikler": [
+        "Dijital avatar oluşturma",
+        "Video Translation (40+ dil)",
+        "Lip-sync teknolojisi",
+        "Stüdyo kalitesi sunum",
+        "Özelleştirilebilir avatar",
+        "API entegrasyonu"
+      ],
       "fiyatDetay": "Ücretsiz: 1 kredi deneme | Creator: $29/ay – 15 kredi | Business: $89/ay – 30 kredi + API | Enterprise: Özel",
-      "alternatifler": ["capcut-ai", "runway", "pika"],
+      "alternatifler": [
+        "capcut-ai",
+        "runway",
+        "pika"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://www.heygen.com",
@@ -817,9 +1287,20 @@
         "Metin veya görsel girdisinden video üretebilen Kling 1.6, Image-to-Video özelliğiyle fotoğraflarınıza hayat verir. Kamera kontrol araçları, farklı sinematik çekim açılarını ve hareketlerini (dolly, pan, yakın çekim) simüle etmenize imkân tanır.",
         "Aylık 166 ücretsiz kredi ile başlayabileceğiniz Kling AI, moda, e-ticaret ve reklam sektörlerinde ürün görselleştirmesi için giderek yaygınlaşmaktadır. RunwayML ve Pika'ya uygun maliyetli bir alternatif arayan kullanıcılar için cazip bir seçenektir."
       ],
-      "ozellikler": ["2 dakika video üretimi", "Gerçekçi fizik simülasyonu", "Image-to-Video özelliği", "Kamera hareketi kontrolü", "166 ücretsiz kredi/ay", "Kling 1.6 modeli"],
+      "ozellikler": [
+        "2 dakika video üretimi",
+        "Gerçekçi fizik simülasyonu",
+        "Image-to-Video özelliği",
+        "Kamera hareketi kontrolü",
+        "166 ücretsiz kredi/ay",
+        "Kling 1.6 modeli"
+      ],
       "fiyatDetay": "Ücretsiz: 166 kredi/ay | Standard: $9.99/ay – 660 kredi | Pro: $29.99/ay – 3.000 kredi",
-      "alternatifler": ["runway", "pika", "sora"],
+      "alternatifler": [
+        "runway",
+        "pika",
+        "sora"
+      ],
       "affiliateUrl": null,
       "kategori": "video",
       "url": "https://klingai.com",
@@ -827,6 +1308,37 @@
       "turkceArayuz": false,
       "etiket": "yeni",
       "logo": "🎬"
+    },
+    {
+      "id": "claude-code",
+      "isim": "Claude Code",
+      "aciklama": "Anthropic'in terminal tabanlı AI kod asistanı. Doğal dil komutlarıyla projeleri okur, dosyaları düzenler ve git komutlarını çalıştırır.",
+      "aciklamaUzun": [
+        "Claude Code, Anthropic tarafından geliştirilen terminal tabanlı bir yapay zeka kod asistanıdır. Cursor veya GitHub Copilot gibi IDE eklentilerinin aksine doğrudan terminalde çalışır ve doğal dil komutlarıyla tüm projeyi anlayıp değiştirebilir.",
+        "Dosyaları okuma, yeni dosyalar oluşturma, mevcut kodu düzenleme, git commit/push yapma, npm paketleri kurma ve test çalıştırma gibi işlemleri tek bir konuşmayla yönetebilirsiniz. Özellikle Next.js, React ve Python projelerinde verimli çalışır.",
+        "Claude Pro ($20/ay) veya Claude Max planlarıyla kullanılabilir. Geliştiriciler için Cursor'a güçlü bir alternatif olarak öne çıkar. MCP (Model Context Protocol) sunucu desteği sayesinde harici araçlarla entegre edilebilir."
+      ],
+      "ozellikler": [
+        "Terminal tabanlı çalışma",
+        "Doğal dil komutları",
+        "Git entegrasyonu",
+        "Çoklu dosya düzenleme",
+        "MCP server desteği",
+        "Otomatik test çalıştırma"
+      ],
+      "fiyatDetay": "Claude Pro: $20/ay | Claude Max: $100-200/ay",
+      "alternatifler": [
+        "cursor",
+        "github-copilot",
+        "windsurf"
+      ],
+      "affiliateUrl": null,
+      "kategori": "kod",
+      "url": "https://claude.com/product/claude-code",
+      "ucret": "ucretli",
+      "turkceArayuz": false,
+      "etiket": "yeni",
+      "logo": "🤖"
     }
   ]
 }
