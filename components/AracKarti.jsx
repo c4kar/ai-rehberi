@@ -32,7 +32,13 @@ export default function AracKarti({ arac }) {
         <div className="flex items-center justify-between pt-3 border-t border-white/6 mt-auto gap-2">
           <TurkceBadge varMi={arac.turkceArayuz} />
           <div className="flex items-center gap-2 shrink-0">
-            <Link href={`/arac/${arac.id}`} className="text-xs text-slate-500 hover:text-slate-300 font-medium transition-colors">
+            <Link
+              href={`/arac/${arac.id}`}
+              className="inline-flex items-center gap-1 text-xs font-bold px-3 py-1.5 rounded-lg border border-violet-500/40 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20 hover:border-violet-400 hover:text-violet-200 transition-all duration-150"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
               Detay
             </Link>
             <a

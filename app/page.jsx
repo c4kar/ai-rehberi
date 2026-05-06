@@ -1,6 +1,7 @@
 import Link from "next/link";
 import toolsData from "@/data/tools.json";
 import KategoriKarti from "@/components/KategoriKarti";
+import AramaFiltre from "@/components/AramaFiltre";
 
 export default function AnaSayfa() {
   const { kategoriler, araclar } = toolsData;
@@ -88,14 +89,10 @@ export default function AnaSayfa() {
         </div>
       </section>
 
-      {/* Tüm araçlar özet */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-10 pb-20">
+      {/* Tüm araçlar — arama + filtreli */}
+      <section id="tum-araclar" className="max-w-6xl mx-auto px-4 sm:px-6 py-10 pb-20">
         <SectionHeader kucuk="Tümü" buyuk="Bütün Araçlar" renk="cyan" />
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-8">
-          {araclar.map((arac) => (
-            <MiniKart key={arac.id} arac={arac} />
-          ))}
-        </div>
+        <AramaFiltre araclar={araclar} />
       </section>
     </>
   );
@@ -140,41 +137,3 @@ function PopulerKart({ arac }) {
   );
 }
 
-function MiniKart({ arac }) {
-  const ucretRenk = {
-    ucretsiz: "text-emerald-400",
-    freemium: "text-amber-400",
-    ucretli:  "text-rose-400",
-  };
-  const ucretLabel = { ucretsiz: "Ücretsiz", freemium: "Freemium", ucretli: "Ücretli" };
-
-  return (
-    <div className="flex items-center gap-3 px-4 py-3 rounded-xl border border-white/6 hover:border-white/12 hover:bg-white/3 transition-all duration-150 cursor-default">
-      <span className="text-xl w-7 text-center shrink-0">{arac.logo}</span>
-      <span className="font-semibold text-white text-sm flex-1 truncate">{arac.isim}</span>
-      {arac.etiket && <EtiketDot etiket={arac.etiket} />}
-      {arac.turkceArayuz && <span className="text-xs shrink-0">🇹🇷</span>}
-      <span className={`text-xs font-semibold shrink-0 ${ucretRenk[arac.ucret]}`}>{ucretLabel[arac.ucret]}</span>
-      <a
-        href={arac.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-slate-600 hover:text-violet-400 transition-colors ml-1 shrink-0"
-        title="Ziyaret et"
-      >
-        <svg xmlns="http://www.w3.org/2000/svg" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-          <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-        </svg>
-      </a>
-    </div>
-  );
-}
-
-function EtiketDot({ etiket }) {
-  const config = {
-    "popüler":  "bg-violet-400",
-    "yeni":     "bg-blue-400",
-    "önerilen": "bg-emerald-400",
-  };
-  return <span className={`w-1.5 h-1.5 rounded-full shrink-0 ${config[etiket] || "bg-slate-600"}`} title={etiket} />;
-}
