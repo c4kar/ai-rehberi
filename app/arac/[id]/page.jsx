@@ -1,22 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import toolsData from "@/data/tools.json";
-
-const kategoriGradient = {
-  gorsel: "from-pink-500 to-rose-600",
-  yazi:   "from-violet-500 to-purple-600",
-  kod:    "from-blue-500 to-cyan-600",
-  egitim: "from-amber-500 to-orange-600",
-  ses:    "from-emerald-500 to-green-600",
-  video:  "from-red-500 to-rose-600",
-};
-
-function initials(isim) {
-  const parts = isim.trim().split(/[\s\-_.]+/);
-  return parts.length >= 2
-    ? (parts[0][0] + parts[1][0]).toUpperCase()
-    : isim.slice(0, 2).toUpperCase();
-}
+import AracLogo from "@/components/AracLogo";
 
 export function generateStaticParams() {
   return toolsData.araclar.map((a) => ({ id: a.id }));
@@ -83,9 +68,7 @@ export default async function AracDetay({ params }) {
 
           {/* Başlık */}
           <div className="flex flex-col sm:flex-row sm:items-start gap-5">
-            <div className={`w-20 h-20 rounded-2xl bg-gradient-to-br ${kategoriGradient[arac.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shadow-xl shrink-0`}>
-              <span className="text-white text-2xl font-extrabold tracking-wide">{initials(arac.isim)}</span>
-            </div>
+            <AracLogo isim={arac.isim} kategori={arac.kategori} url={hedefUrl} size="xl" />
             <div className="flex-1">
               <div className="flex flex-wrap items-center gap-2 mb-2">
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-white">{arac.isim}</h1>
@@ -164,9 +147,7 @@ export default async function AracDetay({ params }) {
                   {alternatifAraclar.map((alt) => (
                     <Link key={alt.id} href={`/arac/${alt.id}`}
                       className="flex items-center gap-4 p-4 rounded-xl border border-white/8 hover:border-white/16 bg-white/3 hover:bg-white/5 transition-all group">
-                      <div className={`w-9 h-9 rounded-lg bg-gradient-to-br ${kategoriGradient[alt.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shrink-0 shadow-sm`}>
-                        <span className="text-white text-[10px] font-extrabold">{initials(alt.isim)}</span>
-                      </div>
+                      <AracLogo isim={alt.isim} kategori={alt.kategori} url={alt.affiliateUrl ?? alt.url} size="sm" />
                       <div className="flex-1 min-w-0">
                         <p className="font-semibold text-white text-sm">{alt.isim}</p>
                         <p className="text-xs text-slate-500 truncate">{alt.aciklama}</p>
@@ -183,8 +164,8 @@ export default async function AracDetay({ params }) {
           <div className="lg:col-span-1">
             <div className="sticky top-24 space-y-4">
               <div className="rounded-2xl border border-white/10 bg-white/4 p-5">
-                <div className={`w-14 h-14 mx-auto mb-3 rounded-2xl bg-gradient-to-br ${kategoriGradient[arac.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shadow-lg`}>
-                  <span className="text-white text-lg font-extrabold tracking-wide">{initials(arac.isim)}</span>
+                <div className="flex justify-center mb-3">
+                  <AracLogo isim={arac.isim} kategori={arac.kategori} url={hedefUrl} size="lg" />
                 </div>
                 <h3 className="font-bold text-white text-center text-lg mb-1">{arac.isim}</h3>
                 <p className="text-xs text-slate-500 text-center mb-5">{kat?.isim} Kategorisi</p>
