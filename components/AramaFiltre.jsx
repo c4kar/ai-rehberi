@@ -84,17 +84,20 @@ export default function AramaFiltre({ araclar }) {
           <FilterBtn
             aktif={ucretFiltre === "ucretsiz_freemium"}
             onClick={() => toggleUcret("ucretsiz_freemium")}
-            label="🆓 Sadece Ücretsiz"
+            label="Sadece Ücretsiz"
+            dot="bg-emerald-400"
           />
           <FilterBtn
             aktif={ucretFiltre === "ucretli"}
             onClick={() => toggleUcret("ucretli")}
-            label="💳 Sadece Ücretli"
+            label="Sadece Ücretli"
+            dot="bg-rose-400"
           />
           <FilterBtn
             aktif={sadeceTurkce}
             onClick={() => setSadeceTurkce((v) => !v)}
-            label="🇹🇷 Türkçe Arayüz"
+            label="Türkçe Arayüz"
+            badge="TR"
           />
           {aktif && (
             <button
@@ -115,7 +118,11 @@ export default function AramaFiltre({ araclar }) {
       {/* Sonuçlar ya da boş durum */}
       {filtreli.length === 0 ? (
         <div className="text-center py-14 border border-white/6 rounded-2xl bg-white/2">
-          <p className="text-3xl mb-3">😔</p>
+          <div className="w-12 h-12 mx-auto mb-3 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+            <svg className="w-6 h-6 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 15.803 7.5 7.5 0 0016.803 15.803z" />
+            </svg>
+          </div>
           <p className="text-slate-400 text-sm font-medium">Aradığın araç bulunamadı.</p>
           <p className="text-slate-600 text-xs mt-1">Filtreleri değiştirmeyi dene.</p>
           <button onClick={sifirla}
@@ -136,16 +143,18 @@ export default function AramaFiltre({ araclar }) {
 
 /* ── Alt bileşenler ── */
 
-function FilterBtn({ aktif, onClick, label }) {
+function FilterBtn({ aktif, onClick, label, dot, badge }) {
   return (
     <button
       onClick={onClick}
-      className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold border transition-all duration-150 ${
+      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold border transition-all duration-150 ${
         aktif
           ? "bg-violet-600 border-violet-500 text-white shadow-lg shadow-violet-500/20"
           : "bg-white/5 border-white/10 text-slate-400 hover:text-white hover:border-white/20"
       }`}
     >
+      {dot && <span className={`w-1.5 h-1.5 rounded-full shrink-0 ${aktif ? "bg-white" : dot}`} />}
+      {badge && <span className={`text-[9px] font-bold px-1 py-0.5 rounded ${aktif ? "bg-white/20 text-white" : "bg-blue-500/20 text-blue-400"}`}>{badge}</span>}
       {label}
     </button>
   );
@@ -163,8 +172,10 @@ function MiniKart({ arac }) {
               title={arac.etiket} />
       )}
 
-      {/* Türkçe bayrağı */}
-      {arac.turkceArayuz && <span className="text-xs shrink-0">🇹🇷</span>}
+      {/* Türkçe badge */}
+      {arac.turkceArayuz && (
+        <span className="text-[9px] font-bold text-blue-300 bg-blue-500/15 border border-blue-500/25 px-1.5 py-0.5 rounded-full tracking-wide shrink-0">TR</span>
+      )}
 
       {/* Ücret */}
       <span className={`text-xs font-semibold shrink-0 ${ucretRenk[arac.ucret]}`}>

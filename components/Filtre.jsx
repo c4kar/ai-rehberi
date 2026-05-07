@@ -78,7 +78,7 @@ export default function Filtre({ araclar }) {
               : "bg-white/5 border-white/10 text-slate-400 hover:text-white"
           }`}
         >
-          <span>🇹🇷</span>
+          <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded ${sadeceTurkce ? "bg-blue-400/20 text-blue-200" : "bg-blue-500/15 text-blue-400"}`}>TR</span>
           Türkçe Arayüz
         </button>
       </div>
@@ -101,7 +101,11 @@ export default function Filtre({ araclar }) {
       {/* Sonuçlar */}
       {filtreli.length === 0 ? (
         <div className="text-center py-20">
-          <p className="text-4xl mb-3">🔍</p>
+          <div className="w-14 h-14 mx-auto mb-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+            <svg className="w-7 h-7 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 15.803 7.5 7.5 0 0016.803 15.803z" />
+            </svg>
+          </div>
           <p className="text-slate-400">Aramanızla eşleşen araç bulunamadı.</p>
           <button onClick={() => { setArama(""); setUcret("tumu"); setSadeceTurkce(false); }}
             className="mt-4 text-violet-400 hover:text-violet-300 text-sm font-semibold">

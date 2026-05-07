@@ -31,9 +31,9 @@ const kategoriTema = {
 };
 
 const etiketConfig = {
-  "popüler":  { cls: "bg-violet-500/20 text-violet-300 border-violet-500/30", icon: "🔥" },
-  "yeni":     { cls: "bg-blue-500/20 text-blue-300 border-blue-500/30",       icon: "✨" },
-  "önerilen": { cls: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", icon: "⭐" },
+  "popüler":  { cls: "bg-violet-500/20 text-violet-300 border-violet-500/30", dot: "bg-violet-400"  },
+  "yeni":     { cls: "bg-blue-500/20 text-blue-300 border-blue-500/30",       dot: "bg-blue-400"    },
+  "önerilen": { cls: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", dot: "bg-emerald-400" },
 };
 
 export default async function AracDetay({ params }) {
@@ -74,8 +74,9 @@ export default async function AracDetay({ params }) {
               <div className="flex flex-wrap items-center gap-2 mb-2">
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-white">{arac.isim}</h1>
                 {arac.etiket && (
-                  <span className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-full border ${etiketConfig[arac.etiket]?.cls}`}>
-                    {etiketConfig[arac.etiket]?.icon} {arac.etiket}
+                  <span className={`inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full border ${etiketConfig[arac.etiket]?.cls}`}>
+                    <span className={`w-1 h-1 rounded-full ${etiketConfig[arac.etiket]?.dot}`} />
+                    {arac.etiket}
                   </span>
                 )}
               </div>
@@ -83,12 +84,15 @@ export default async function AracDetay({ params }) {
 
               {/* Hızlı meta chips */}
               <div className="flex flex-wrap gap-2">
-                <Chip icon={arac.ucret === "ucretsiz" ? "🆓" : arac.ucret === "freemium" ? "💡" : "💳"}
+                <Chip
+                  dot={{ ucretsiz: "bg-emerald-400", freemium: "bg-amber-400", ucretli: "bg-rose-400" }[arac.ucret]}
                   label={{ ucretsiz: "Ücretsiz", freemium: "Freemium", ucretli: "Ücretli" }[arac.ucret]}
                   color={{ ucretsiz: "text-emerald-400", freemium: "text-amber-400", ucretli: "text-rose-400" }[arac.ucret]} />
-                <Chip icon="🇹🇷" label={arac.turkceArayuz ? "Türkçe Arayüz Var" : "Türkçe Arayüz Yok"}
+                <Chip
+                  dot={arac.turkceArayuz ? "bg-blue-400" : "bg-slate-600"}
+                  label={arac.turkceArayuz ? "Türkçe Arayüz Var" : "Türkçe Arayüz Yok"}
                   color={arac.turkceArayuz ? "text-blue-400" : "text-slate-500"} />
-                {kat && <Chip icon={kat.ikon} label={kat.isim} color={tema.accent} />}
+                {kat && <Chip dot={`${tema.accent.replace("text-", "bg-")}`} label={kat.isim} color={tema.accent} />}
               </div>
             </div>
           </div>
@@ -180,7 +184,7 @@ export default async function AracDetay({ params }) {
 
                 <div className="mt-4 pt-4 border-t border-white/8 space-y-2.5 text-xs">
                   <InfoRow label="Ücret" value={{ ucretsiz: "Ücretsiz", freemium: "Freemium", ucretli: "Ücretli" }[arac.ucret]} />
-                  <InfoRow label="Türkçe" value={arac.turkceArayuz ? "✅ Var" : "❌ Yok"} />
+                  <InfoRow label="Türkçe" value={arac.turkceArayuz ? "Var" : "Yok"} valueColor={arac.turkceArayuz ? "text-emerald-400" : "text-slate-500"} />
                   <InfoRow label="Kategori" value={kat?.isim} />
                 </div>
               </div>
@@ -197,19 +201,20 @@ export default async function AracDetay({ params }) {
   );
 }
 
-function Chip({ icon, label, color }) {
+function Chip({ dot, label, color }) {
   return (
     <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-white/6 border border-white/10 ${color}`}>
-      <span>{icon}</span> {label}
+      <span className={`w-1.5 h-1.5 rounded-full shrink-0 ${dot}`} />
+      {label}
     </span>
   );
 }
 
-function InfoRow({ label, value }) {
+function InfoRow({ label, value, valueColor }) {
   return (
     <div className="flex justify-between">
       <span className="text-slate-600">{label}</span>
-      <span className="text-slate-300 font-semibold">{value}</span>
+      <span className={`font-semibold ${valueColor ?? "text-slate-300"}`}>{value}</span>
     </div>
   );
 }

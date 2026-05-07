@@ -69,13 +69,14 @@ export default async function KategoriSayfasi({ params }) {
           {/* Stat chip'leri */}
           <div className="flex flex-wrap gap-2.5 mt-6">
             {[
-              { label: `${araclar.length} toplam araç`,        ikon: "📦" },
-              { label: `${ucretsizler.length} ücretsiz/freemium`, ikon: "🆓" },
-              { label: `${turkceOlanlar.length} Türkçe arayüz`,   ikon: "🇹🇷" },
-              { label: `${populerler.length} popüler`,           ikon: "🔥" },
-            ].map(({ label, ikon }) => (
+              { label: "toplam araç",        sayi: araclar.length      },
+              { label: "ücretsiz/freemium",  sayi: ucretsizler.length  },
+              { label: "Türkçe arayüz",      sayi: turkceOlanlar.length },
+              { label: "popüler",            sayi: populerler.length   },
+            ].map(({ label, sayi }) => (
               <span key={label} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs text-slate-300 font-medium ${tema.border} ${tema.bg}`}>
-                <span>{ikon}</span> {label}
+                <span className={`font-bold ${tema.accent}`}>{sayi}</span>
+                {label}
               </span>
             ))}
           </div>
@@ -85,7 +86,11 @@ export default async function KategoriSayfasi({ params }) {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
         {araclar.length === 0 ? (
           <div className="text-center py-24">
-            <p className="text-5xl mb-4">🔭</p>
+            <div className="w-14 h-14 mx-auto mb-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+              <svg className="w-7 h-7 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 15.803 7.5 7.5 0 0016.803 15.803z" />
+              </svg>
+            </div>
             <p className="text-lg text-slate-400">Bu kategoride henüz araç eklenmemiş.</p>
           </div>
         ) : (
@@ -104,9 +109,8 @@ export default async function KategoriSayfasi({ params }) {
                   href={`/kategori/${k.slug}`}
                   className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl border ${t.border} ${t.bg} text-slate-400 hover:text-white text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5`}
                 >
-                  <span>{k.ikon}</span>
                   {k.isim}
-                  <span className={`text-xs ${t.accent}`}>
+                  <span className={`text-xs font-bold ${t.accent}`}>
                     {toolsData.araclar.filter((a) => a.kategori === k.slug).length}
                   </span>
                 </Link>
