@@ -3,6 +3,22 @@ import toolsData from "@/data/tools.json";
 import KategoriKarti from "@/components/KategoriKarti";
 import AramaFiltre from "@/components/AramaFiltre";
 
+const kategoriGradient = {
+  gorsel: "from-pink-500 to-rose-600",
+  yazi:   "from-violet-500 to-purple-600",
+  kod:    "from-blue-500 to-cyan-600",
+  egitim: "from-amber-500 to-orange-600",
+  ses:    "from-emerald-500 to-green-600",
+  video:  "from-red-500 to-rose-600",
+};
+
+function initials(isim) {
+  const parts = isim.trim().split(/[\s\-_.]+/);
+  return parts.length >= 2
+    ? (parts[0][0] + parts[1][0]).toUpperCase()
+    : isim.slice(0, 2).toUpperCase();
+}
+
 export default function AnaSayfa() {
   const { kategoriler, araclar } = toolsData;
   const ucretsizSayisi = araclar.filter((a) => a.ucret !== "ucretli").length;
@@ -117,8 +133,8 @@ function SectionHeader({ kucuk, buyuk, renk }) {
 function PopulerKart({ arac }) {
   return (
     <div className="group flex items-center gap-4 p-4 rounded-xl border border-white/8 hover:border-white/15 bg-white/3 hover:bg-white/5 transition-all duration-200 hover:-translate-y-0.5">
-      <div className="w-11 h-11 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition-transform">
-        {arac.logo}
+      <div className={`w-11 h-11 rounded-xl bg-gradient-to-br ${kategoriGradient[arac.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-md`}>
+        <span className="text-white text-xs font-extrabold tracking-wide">{initials(arac.isim)}</span>
       </div>
       <div className="flex-1 min-w-0">
         <div className="flex items-center gap-2 mb-0.5">

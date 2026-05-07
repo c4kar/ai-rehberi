@@ -1,5 +1,21 @@
 import Link from "next/link";
 
+const kategoriGradient = {
+  gorsel: "from-pink-500 to-rose-600",
+  yazi:   "from-violet-500 to-purple-600",
+  kod:    "from-blue-500 to-cyan-600",
+  egitim: "from-amber-500 to-orange-600",
+  ses:    "from-emerald-500 to-green-600",
+  video:  "from-red-500 to-rose-600",
+};
+
+function initials(isim) {
+  const parts = isim.trim().split(/[\s\-_.]+/);
+  return parts.length >= 2
+    ? (parts[0][0] + parts[1][0]).toUpperCase()
+    : isim.slice(0, 2).toUpperCase();
+}
+
 export default function AracKarti({ arac }) {
   return (
     <div className="group relative flex flex-col rounded-2xl border border-white/8 hover:border-white/18 bg-white/3 card-gradient transition-all duration-300 hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1 overflow-hidden">
@@ -16,8 +32,8 @@ export default function AracKarti({ arac }) {
       <div className="p-5 flex flex-col gap-3 flex-1">
         {/* Başlık */}
         <div className="flex items-start gap-3 pr-14">
-          <div className="w-11 h-11 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center text-xl shrink-0 group-hover:scale-110 transition-transform duration-300">
-            {arac.logo}
+          <div className={`w-11 h-11 rounded-xl bg-gradient-to-br ${kategoriGradient[arac.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-md`}>
+            <span className="text-white text-xs font-extrabold tracking-wide">{initials(arac.isim)}</span>
           </div>
           <div className="min-w-0 pt-0.5">
             <h3 className="font-bold text-white text-base leading-tight">{arac.isim}</h3>

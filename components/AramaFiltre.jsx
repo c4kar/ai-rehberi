@@ -3,6 +3,22 @@
 import { useState, useMemo } from "react";
 import Link from "next/link";
 
+const kategoriGradient = {
+  gorsel: "from-pink-500 to-rose-600",
+  yazi:   "from-violet-500 to-purple-600",
+  kod:    "from-blue-500 to-cyan-600",
+  egitim: "from-amber-500 to-orange-600",
+  ses:    "from-emerald-500 to-green-600",
+  video:  "from-red-500 to-rose-600",
+};
+
+function initials(isim) {
+  const parts = isim.trim().split(/[\s\-_.]+/);
+  return parts.length >= 2
+    ? (parts[0][0] + parts[1][0]).toUpperCase()
+    : isim.slice(0, 2).toUpperCase();
+}
+
 /* Türkçe karakterleri normalize ederek case-insensitive arama */
 function normalize(str) {
   return str
@@ -163,7 +179,9 @@ function FilterBtn({ aktif, onClick, label, dot, badge }) {
 function MiniKart({ arac }) {
   return (
     <div className="flex items-center gap-3 px-3 py-2.5 rounded-xl border border-white/6 hover:border-white/14 hover:bg-white/3 transition-all duration-150 group">
-      <span className="text-xl w-7 text-center shrink-0">{arac.logo}</span>
+      <div className={`w-7 h-7 rounded-lg bg-gradient-to-br ${kategoriGradient[arac.kategori] ?? "from-slate-500 to-slate-700"} flex items-center justify-center shrink-0 shadow-sm`}>
+        <span className="text-white text-[9px] font-extrabold">{initials(arac.isim)}</span>
+      </div>
       <span className="font-semibold text-white text-sm flex-1 truncate min-w-0">{arac.isim}</span>
 
       {/* Etiket dot */}
