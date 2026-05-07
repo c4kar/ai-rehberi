@@ -61,15 +61,16 @@ export default function AracKarti({ arac }) {
 
 function EtiketBadge({ etiket }) {
   const config = {
-    "popüler":   { cls: "bg-violet-500/20 text-violet-300 border-violet-500/30", icon: "🔥" },
-    "yeni":      { cls: "bg-blue-500/20 text-blue-300 border-blue-500/30",       icon: "✨" },
-    "önerilen":  { cls: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", icon: "⭐" },
+    "popüler":   { cls: "bg-violet-500/20 text-violet-300 border-violet-500/30", dot: "bg-violet-400" },
+    "yeni":      { cls: "bg-blue-500/20 text-blue-300 border-blue-500/30",       dot: "bg-blue-400"   },
+    "önerilen":  { cls: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30", dot: "bg-emerald-400" },
   };
   const c = config[etiket];
   if (!c) return null;
   return (
-    <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${c.cls} uppercase tracking-wide`}>
-      {c.icon} {etiket}
+    <span className={`inline-flex items-center gap-1.5 text-[10px] font-bold px-2 py-0.5 rounded-full border ${c.cls} uppercase tracking-wide`}>
+      <span className={`w-1 h-1 rounded-full ${c.dot}`} />
+      {etiket}
     </span>
   );
 }
@@ -91,12 +92,12 @@ function UcretBadge({ ucret }) {
 
 function TurkceBadge({ varMi }) {
   return varMi ? (
-    <span className="inline-flex items-center gap-1.5 text-xs text-slate-300 font-medium">
-      <span className="text-sm">🇹🇷</span> Türkçe var
+    <span className="inline-flex items-center gap-1.5 text-[10px] font-bold text-blue-300 bg-blue-500/10 border border-blue-500/20 px-2 py-0.5 rounded-full tracking-wide">
+      TR · Türkçe
     </span>
   ) : (
     <span className="inline-flex items-center gap-1.5 text-xs text-slate-600 font-medium">
-      <span className="text-sm">🌐</span> Türkçe yok
+      Türkçe yok
     </span>
   );
 }

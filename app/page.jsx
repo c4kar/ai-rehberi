@@ -50,14 +50,14 @@ export default function AnaSayfa() {
           {/* İstatistik çubuğu */}
           <div className="inline-grid grid-cols-3 divide-x divide-white/8 rounded-2xl overflow-hidden border border-white/8 bg-white/4">
             {[
-              { sayi: araclar.length, label: "AI Aracı",            ikon: "🤖" },
-              { sayi: ucretsizSayisi, label: "Ücretsiz / Freemium", ikon: "🆓" },
-              { sayi: turkceSayisi,   label: "Türkçe Arayüz",       ikon: "🇹🇷" },
-            ].map(({ sayi, label, ikon }) => (
-              <div key={label} className="px-8 py-5 text-center">
-                <div className="text-2xl mb-1">{ikon}</div>
+              { sayi: araclar.length, label: "AI Aracı",            dot: "bg-violet-400" },
+              { sayi: ucretsizSayisi, label: "Ücretsiz / Freemium", dot: "bg-emerald-400" },
+              { sayi: turkceSayisi,   label: "Türkçe Arayüz",       dot: "bg-blue-400" },
+            ].map(({ sayi, label, dot }) => (
+              <div key={label} className="px-8 py-5 text-center relative">
+                <div className={`absolute top-0 left-1/2 -translate-x-1/2 w-6 h-0.5 rounded-full ${dot}`} />
                 <div className="text-3xl font-extrabold text-white tabular-nums">{sayi}</div>
-                <div className="text-xs text-slate-500 mt-0.5 whitespace-nowrap">{label}</div>
+                <div className="text-xs text-slate-500 mt-1 whitespace-nowrap">{label}</div>
               </div>
             ))}
           </div>
@@ -100,14 +100,16 @@ export default function AnaSayfa() {
 
 function SectionHeader({ kucuk, buyuk, renk }) {
   const renkler = {
-    violet: "text-violet-400",
-    blue: "text-blue-400",
-    cyan: "text-cyan-400",
+    violet: { text: "text-violet-400", bar: "from-violet-500" },
+    blue:   { text: "text-blue-400",   bar: "from-blue-500"   },
+    cyan:   { text: "text-cyan-400",   bar: "from-cyan-500"   },
   };
+  const r = renkler[renk] || renkler.violet;
   return (
     <div>
-      <p className={`text-xs font-bold uppercase tracking-widest mb-1 ${renkler[renk] || "text-violet-400"}`}>{kucuk}</p>
-      <h2 className="text-2xl sm:text-3xl font-extrabold text-white">{buyuk}</h2>
+      <p className={`text-xs font-bold uppercase tracking-widest mb-1 ${r.text}`}>{kucuk}</p>
+      <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">{buyuk}</h2>
+      <div className={`w-10 h-0.5 rounded-full bg-gradient-to-r ${r.bar} to-transparent`} />
     </div>
   );
 }
@@ -121,7 +123,9 @@ function PopulerKart({ arac }) {
       <div className="flex-1 min-w-0">
         <div className="flex items-center gap-2 mb-0.5">
           <p className="font-bold text-white text-sm">{arac.isim}</p>
-          {arac.turkceArayuz && <span className="text-xs">🇹🇷</span>}
+          {arac.turkceArayuz && (
+              <span className="text-[9px] font-bold text-blue-300 bg-blue-500/15 border border-blue-500/25 px-1.5 py-0.5 rounded-full tracking-wide">TR</span>
+            )}
         </div>
         <p className="text-xs text-slate-500 truncate">{arac.aciklama.slice(0, 60)}…</p>
       </div>

@@ -20,9 +20,9 @@ export default function RootLayout({
         <footer className="border-t border-white/5 mt-8">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
             <div className="flex items-center gap-2">
-              <span>🤖</span>
               <span className="font-semibold text-slate-500">AI Rehberi</span>
-              <span>— Türkçe Yapay Zeka Araçları</span>
+              <span className="text-slate-700">—</span>
+              <span>Türkçe Yapay Zeka Araçları</span>
             </div>
             <span>© 2025 · Tüm hakları saklıdır</span>
           </div>
